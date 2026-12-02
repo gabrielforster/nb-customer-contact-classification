@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Triagem de contatos · Naive Bayes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="page-head">
+    <div>
+      <h1>Triagem de contatos com Naive Bayes</h1>
+      <p class="sub">O cliente escreve; o modelo decide para qual setor o atendimento vai, ou passa a vez.
+        Tudo roda no navegador, a partir do modelo exportado pelo notebook.</p>
+    </div>
+    <label class="threshold">
+      <span>Limiar de confiança <strong id="threshold-value">0,90</strong></span>
+      <input id="threshold" type="range" min="0.3" max="0.99" step="0.01" value="0.9">
+    </label>
+  </header>
+
+  <main class="grid">
+    <section class="panel chat" aria-label="Simulação de atendimento">
+      <div class="panel-head">
+        <h2>Atendimento</h2>
+        <button id="reset" type="button" class="ghost">Nova conversa</button>
+      </div>
+      <ol id="messages" class="messages" aria-live="polite"></ol>
+      <div class="examples" id="examples" aria-label="Mensagens de exemplo"></div>
+      <form id="composer" class="composer" autocomplete="off">
+        <input id="input" type="text" placeholder="Escreva como um cliente (o modelo foi treinado em inglês)" aria-label="Mensagem do cliente">
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <section class="panel analysis" aria-label="Por que o modelo decidiu">
+      <div class="panel-head"><h2>Por que o modelo decidiu</h2></div>
+      <div id="analysis" class="analysis-body">
+        <p class="empty">Envie uma mensagem para ver o que o modelo enxerga.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    Naive Bayes Multinomial treinado no <a href="https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset">Bitext Customer Support Dataset</a>
+    (27 intenções, 11 setores). Saudações como "Oi" e "Bom dia" não recebem nota: o atendimento espera o pedido.
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

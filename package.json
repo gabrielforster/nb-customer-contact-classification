@@ -3,6 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test ts/"
+    "build:web": "node scripts/build-web.mjs",
+    "test": "node --test ts/",
+    "preview": "python3 -m http.server 8000"
   }
 }
