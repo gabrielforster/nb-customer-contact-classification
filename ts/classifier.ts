@@ -1,0 +1,76 @@
+/**
+ * Multinomial Naive Bayes scorer for a model exported by the notebook (modelo/intent_nb.json).
+ * Reproduces scikit-learn's CountVectorizer (default settings) + MultinomialNB(fit_prior=True).
+ */
+
+export interface ExportedModel {
+  alpha: number;
+  classes: string[];
+  vocabulary: string[];
+  classCounts: number[];
+  /** Per class, sparse [wordIndex, count] pairs. */
+  featureCounts: [number, number][][];
+}
+
+export interface Prediction {
+  intent: string;
+  probability: number;
+}
+
+// CountVectorizer's default token_pattern is (?u)\b\w\w+\b: runs of 2+ word characters.
+const TOKEN = /[\p{L}\p{N}_]{2,}/gu;
+
+export function tokenize(text: string): string[] {
+  return text.toLowerCase().match(TOKEN) ?? [];
+}
+
+export class IntentClassifier {
+  readonly classes: string[];
+  private readonly index: Map<string, number>;
+  private readonly logPrior: number[];
+  /** logProb[c][w] = log P(word w | class c), with Laplace/Lidstone smoothing. */
+  private readonly logProb: Float64Array[];
+
+  constructor(model: ExportedModel) {
+    this.classes = model.classes;
+    this.index = new Map(model.vocabulary.map((word, i) => [word, i]));
+
+    const total = model.classCounts.reduce((a, b) => a + b, 0);
+    this.logPrior = model.classCounts.map((n) => Math.log(n) - Math.log(total));
+
+    const vocabSize = model.vocabulary.length;
+    this.logProb = model.featureCounts.map((pairs) => {
+      const counts = new Float64Array(vocabSize).fill(model.alpha);
+      for (const [word, count] of pairs) counts[word] += count;
+      const logTotal = Math.log(counts.reduce((a, b) => a + b, 0));
+      return counts.map((c) => Math.log(c) - logTotal);
+    });
+  }
+
+  /** All intents with their probability, most likely first. */
+  predictProba(text: string): Prediction[] {
+    const words = tokenize(text)
+      .map((w) => this.index.get(w))
+      .filter((i): i is number => i !== undefined);
+
+    const scores = this.logPrior.map((prior, c) =>
+      words.reduce((sum, w) => sum + this.logProb[c][w], prior),
+    );
+    const max = Math.max(...scores);
+    const exp = scores.map((s) => Math.exp(s - max));
+    const norm = exp.reduce((a, b) => a + b, 0);
+
+    return this.classes
+      .map((intent, c) => ({ intent, probability: exp[c] / norm }))
+      .sort((a, b) => b.probability - a.probability);
+  }
+
+  /**
+   * Most likely intent, or null when the model is not confident enough
+   * (hand the message to an LLM or a human instead).
+   */
+  predict(text: string, minConfidence = 0): Prediction | null {
+    const best = this.predictProba(text)[0];
+    return best.probability >= minConfidence ? best : null;
+  }
+}

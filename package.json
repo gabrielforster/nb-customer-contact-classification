@@ -1,0 +1,8 @@
+{
+  "name": "nb-customer-contact-classification",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test ts/"
+  }
+}
