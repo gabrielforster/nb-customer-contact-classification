@@ -1,0 +1,5052 @@
+[
+ {
+  "text": "I need help to request refunds",
+  "intent": "check_refund_policy",
+  "probability": 0.8428607063025046
+ },
+ {
+  "text": "can yaa help me talking with a live agent",
+  "intent": "contact_human_agent",
+  "probability": 0.9999999292638496
+ },
+ {
+  "text": "hrlp me check when will my product arrive",
+  "intent": "delivery_period",
+  "probability": 0.9999999998565556
+ },
+ {
+  "text": "can you help me restoring myPIN code?",
+  "intent": "recover_password",
+  "probability": 0.9997148097694213
+ },
+ {
+  "text": "I want to report signup errors",
+  "intent": "registration_problems",
+  "probability": 0.999545059003555
+ },
+ {
+  "text": "I don't know what to doto speak to someone",
+  "intent": "contact_human_agent",
+  "probability": 0.9999610861718805
+ },
+ {
+  "text": "I have to inform of na issue with signup",
+  "intent": "registration_problems",
+  "probability": 0.9978026751204461
+ },
+ {
+  "text": "I ordered some item, cancel purchase {{Order Number}}",
+  "intent": "cancel_order",
+  "probability": 0.999978579791445
+ },
+ {
+  "text": "need assistance seeing ur available payment methods",
+  "intent": "check_payment_methods",
+  "probability": 0.9999999705823162
+ },
+ {
+  "text": "I do not know how I could check the ETA of purchase {{Order Number}}",
+  "intent": "track_order",
+  "probability": 0.999999998104542
+ },
+ {
+  "text": "help me to see at what time I can contact customer service",
+  "intent": "contact_customer_service",
+  "probability": 1.0
+ },
+ {
+  "text": "would it be possible to locate the invoice from {{Person Name}}",
+  "intent": "check_invoice",
+  "probability": 0.9979175750086953
+ },
+ {
+  "text": "help me see your accepted payment options",
+  "intent": "check_payment_methods",
+  "probability": 0.9999999999381224
+ },
+ {
+  "text": "I want help notifying of an error with online payment",
+  "intent": "payment_issue",
+  "probability": 0.9999956525693249
+ },
+ {
+  "text": "want help seeing in what cases can i request a reimbursement",
+  "intent": "check_refund_policy",
+  "probability": 0.9999999999876437
+ },
+ {
+  "text": "could I see how long the fucking refunds usually take?",
+  "intent": "check_refund_policy",
+  "probability": 0.9964384244748868
+ },
+ {
+  "text": "help with an address modification",
+  "intent": "change_shipping_address",
+  "probability": 0.999437334634513
+ },
+ {
+  "text": "I am unhappy with your work, how do I lodge a reclamation?",
+  "intent": "complaint",
+  "probability": 0.9999999999996732
+ },
+ {
+  "text": "I do not know what to do to check the termination penalties",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9999997011979593
+ },
+ {
+  "text": "tgell me more about a shipping address update",
+  "intent": "change_shipping_address",
+  "probability": 0.9999999964280981
+ },
+ {
+  "text": "can ya help me to notify of an trouble with online payments",
+  "intent": "payment_issue",
+  "probability": 0.9999999935198147
+ },
+ {
+  "text": "can you help me see how soon can I expect my item?",
+  "intent": "delivery_period",
+  "probability": 0.9999999991285904
+ },
+ {
+  "text": "I want to leave an opinion for a product, help me",
+  "intent": "review",
+  "probability": 0.9999999913063959
+ },
+ {
+  "text": "I would like to report issues with sign-up",
+  "intent": "registration_problems",
+  "probability": 0.9999999672202128
+ },
+ {
+  "text": "i have got ot use the freemium account how could i do it",
+  "intent": "switch_account",
+  "probability": 0.9863753248637883
+ },
+ {
+  "text": "I don't know what I have to do to download invoice #00108",
+  "intent": "get_invoice",
+  "probability": 0.9999886268667392
+ },
+ {
+  "text": "I want assistance to download the invoice #00108",
+  "intent": "get_invoice",
+  "probability": 0.9994841350004079
+ },
+ {
+  "text": "get refund of money",
+  "intent": "get_refund",
+  "probability": 0.9999818689078456
+ },
+ {
+  "text": "how can I list your available payment methods?",
+  "intent": "check_payment_methods",
+  "probability": 0.9999999999598792
+ },
+ {
+  "text": "what do I need to do to see the terminbation fee?",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9988607537742757
+ },
+ {
+  "text": "i do not know wht i have to do to check the bill #37777",
+  "intent": "check_invoice",
+  "probability": 0.7202745874973919
+ },
+ {
+  "text": "I have got to check what payment methods are available",
+  "intent": "check_payment_methods",
+  "probability": 0.9987472893589662
+ },
+ {
+  "text": "I want to purchase several of your article, how do I do it?",
+  "intent": "place_order",
+  "probability": 0.9999996118766219
+ },
+ {
+  "text": "switch user",
+  "intent": "switch_account",
+  "probability": 0.9188705071554124
+ },
+ {
+  "text": "assistance to see the restitution status",
+  "intent": "track_refund",
+  "probability": 0.9969345817630564
+ },
+ {
+  "text": "is it possible to talk with asn operator?",
+  "intent": "contact_human_agent",
+  "probability": 0.999699127192291
+ },
+ {
+  "text": "want hewlp locating order {{Order Number}}",
+  "intent": "track_order",
+  "probability": 0.9587194831333311
+ },
+ {
+  "text": "i do not know how i can see ur payhment options",
+  "intent": "check_payment_methods",
+  "probability": 0.9994323775725198
+ },
+ {
+  "text": "add some products to order {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.9999888653850658
+ },
+ {
+  "text": "i cant make a payment i wanna repotr a problem",
+  "intent": "payment_issue",
+  "probability": 0.9999978674893805
+ },
+ {
+  "text": "check invoice from June",
+  "intent": "check_invoice",
+  "probability": 0.9873642554238912
+ },
+ {
+  "text": "reporting payment issues",
+  "intent": "payment_issue",
+  "probability": 0.9997415771365271
+ },
+ {
+  "text": "how to use the platinum profile",
+  "intent": "switch_account",
+  "probability": 0.9998863329231608
+ },
+ {
+  "text": "wana see the allowed payment modalities how can i do it",
+  "intent": "check_payment_methods",
+  "probability": 0.9999999993086703
+ },
+ {
+  "text": "hwy I cannot set up a shipping address valid",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999999998903171
+ },
+ {
+  "text": "help to leave feedback for a product",
+  "intent": "review",
+  "probability": 0.9999999847226598
+ },
+ {
+  "text": "help me making a complaint against  your company",
+  "intent": "complaint",
+  "probability": 0.9999999997972147
+ },
+ {
+  "text": "I want help talking with customer assistance",
+  "intent": "contact_customer_service",
+  "probability": 0.997635616039935
+ },
+ {
+  "text": "i do not know what i need to do to report signup errors",
+  "intent": "registration_problems",
+  "probability": 0.9999180687467174
+ },
+ {
+  "text": "how can  i purchase something",
+  "intent": "change_order",
+  "probability": 0.7302093249375194
+ },
+ {
+  "text": "i want assistance to see the eta of the ordder {{Order Number}}",
+  "intent": "track_order",
+  "probability": 0.9999999999813838
+ },
+ {
+  "text": "I want assistance contacting an assistant",
+  "intent": "contact_human_agent",
+  "probability": 0.9999881921079125
+ },
+ {
+  "text": "I want to see what payment options are availabl",
+  "intent": "check_payment_methods",
+  "probability": 0.9993196804172171
+ },
+ {
+  "text": "I am having errors registering , what could I do?",
+  "intent": "registration_problems",
+  "probability": 0.999912314056307
+ },
+ {
+  "text": "I want assistance to check the termination peenalty",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9996260767628814
+ },
+ {
+  "text": "I am trying to talk to somebody",
+  "intent": "contact_human_agent",
+  "probability": 0.9997849614092478
+ },
+ {
+  "text": "correct details on freemium account",
+  "intent": "edit_account",
+  "probability": 0.9999999995606714
+ },
+ {
+  "text": "can you helpme opening a {{Account Category}} account?",
+  "intent": "create_account",
+  "probability": 0.9937524904422603
+ },
+ {
+  "text": "help me seeing how long it takes for the delivery to rarive",
+  "intent": "delivery_period",
+  "probability": 0.9999989720318635
+ },
+ {
+  "text": "I want to acquire an item, can I get some help ?",
+  "intent": "place_order",
+  "probability": 0.9999587259270151
+ },
+ {
+  "text": "I have got to locate purchase {{Order Number}}, I need help",
+  "intent": "track_order",
+  "probability": 0.986030088595283
+ },
+ {
+  "text": "I want to speak with damn customer support, help me",
+  "intent": "contact_customer_service",
+  "probability": 0.9999983681390489
+ },
+ {
+  "text": "I have got to obtain a reimbursement",
+  "intent": "get_refund",
+  "probability": 0.9993310789779701
+ },
+ {
+  "text": "help me to list the allowed payment modalities",
+  "intent": "check_payment_methods",
+  "probability": 0.9999999999977653
+ },
+ {
+  "text": "I need assistanec retrieving my account key",
+  "intent": "recover_password",
+  "probability": 0.9999910361553447
+ },
+ {
+  "text": "question about the lost password",
+  "intent": "recover_password",
+  "probability": 0.9999919428226124
+ },
+ {
+  "text": "can you help me file a customer complaint?",
+  "intent": "complaint",
+  "probability": 0.999998965450358
+ },
+ {
+  "text": "help me notify of an issue with payment",
+  "intent": "payment_issue",
+  "probability": 0.9998006845335314
+ },
+ {
+  "text": "help me to check what delivery methods I can choose",
+  "intent": "delivery_options",
+  "probability": 0.9999998545394496
+ },
+ {
+  "text": "I have got to receive your company newsletter, how to do it?",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999999271467983
+ },
+ {
+  "text": "need to acquire several of ur article",
+  "intent": "place_order",
+  "probability": 0.9999999784463613
+ },
+ {
+  "text": "i have got to download my invoice #12588 how do i do it",
+  "intent": "get_invoice",
+  "probability": 0.9999404761012229
+ },
+ {
+  "text": "want help to solve a payment error",
+  "intent": "payment_issue",
+  "probability": 0.9999960235095756
+ },
+ {
+  "text": "is it possible to demand refunds of my money?",
+  "intent": "get_refund",
+  "probability": 0.999999942075627
+ },
+ {
+  "text": "need help cancelling the newsletter subscription",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999999252109709
+ },
+ {
+  "text": "how do i see the termination penalty",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9999997109085141
+ },
+ {
+  "text": "want help lodging a customer claim against your organization",
+  "intent": "complaint",
+  "probability": 0.9999999999999964
+ },
+ {
+  "text": "I want astandard account, could I open it?",
+  "intent": "create_account",
+  "probability": 0.9972115955223709
+ },
+ {
+  "text": "wanna cange an item of order {{Order Number}} how could i do it",
+  "intent": "change_order",
+  "probability": 0.9999781558674106
+ },
+ {
+  "text": "can I check the damn delivery methods?",
+  "intent": "delivery_options",
+  "probability": 0.9998111013780736
+ },
+ {
+  "text": "remove gold account",
+  "intent": "delete_account",
+  "probability": 0.9953963094530434
+ },
+ {
+  "text": "another {{Account Type}} account",
+  "intent": "create_account",
+  "probability": 0.8439875206845271
+ },
+ {
+  "text": "wanna know more about my corporate newsletter subscription",
+  "intent": "newsletter_subscription",
+  "probability": 0.999999999480508
+ },
+ {
+  "text": "I want assistance seeing when will my item arrive",
+  "intent": "delivery_period",
+  "probability": 0.9999999992178061
+ },
+ {
+  "text": "I want help notifying of troubles with payments",
+  "intent": "payment_issue",
+  "probability": 0.9999998072451789
+ },
+ {
+  "text": "I want to talk to fucking customer assistance",
+  "intent": "contact_customer_service",
+  "probability": 0.9990186789767035
+ },
+ {
+  "text": "help checking the status of the restitution",
+  "intent": "track_refund",
+  "probability": 0.9963241718154227
+ },
+ {
+  "text": "need help deleting some articles from order {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.9999986720092984
+ },
+ {
+  "text": "I do not know what I have to do to delete the pro account",
+  "intent": "delete_account",
+  "probability": 0.9991499865948809
+ },
+ {
+  "text": "help me submit another delivery address",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999990287500422
+ },
+ {
+  "text": "assistance to inform of registration problems",
+  "intent": "registration_problems",
+  "probability": 0.9994711393963345
+ },
+ {
+  "text": "can I see in what cases can I ask for reimbursements?",
+  "intent": "check_refund_policy",
+  "probability": 0.9999999999995808
+ },
+ {
+  "text": "help to give a quick look at my invoice #85632",
+  "intent": "check_invoice",
+  "probability": 0.9999999999997016
+ },
+ {
+  "text": "I'd like to soeak with customer assistance could uhelp me",
+  "intent": "contact_customer_service",
+  "probability": 0.8990146768969238
+ },
+ {
+  "text": "could you help me sign up to the corporate newsletter?",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999999991067554
+ },
+ {
+  "text": "help to shop an article",
+  "intent": "place_order",
+  "probability": 0.9997043242421123
+ },
+ {
+  "text": "assistanec to notify of signup problems",
+  "intent": "registration_problems",
+  "probability": 0.9997464668984971
+ },
+ {
+  "text": "I have to update order {{Order Number}}, how to do it?",
+  "intent": "change_order",
+  "probability": 0.9905103862764154
+ },
+ {
+  "text": "I do not know what I need to do to download my bill #85632",
+  "intent": "get_invoice",
+  "probability": 0.9999917618896653
+ },
+ {
+  "text": "how can I see if there is anything wrong with my rebate?",
+  "intent": "track_refund",
+  "probability": 0.9999999999998579
+ },
+ {
+  "text": "i need help with swapping something of order {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.9999696138290953
+ },
+ {
+  "text": "I have got to restore my password",
+  "intent": "recover_password",
+  "probability": 0.9999931847234009
+ },
+ {
+  "text": "i cannot sign up help me reporting sign-up errors",
+  "intent": "registration_problems",
+  "probability": 0.9999999390311222
+ },
+ {
+  "text": "have problems with canceling order {{Order Number}}",
+  "intent": "cancel_order",
+  "probability": 0.9999638569577505
+ },
+ {
+  "text": "I want to lodge a customer claim against your organization",
+  "intent": "complaint",
+  "probability": 1.0
+ },
+ {
+  "text": "i want assistance to check the invoices from {{Person Name}}",
+  "intent": "check_invoice",
+  "probability": 0.9993388804540954
+ },
+ {
+  "text": "I am trying to check how long reimbursements usually tke",
+  "intent": "check_refund_policy",
+  "probability": 0.9945288553014602
+ },
+ {
+  "text": "need assistance seeing the payment methods",
+  "intent": "check_payment_methods",
+  "probability": 0.9999598899707627
+ },
+ {
+  "text": "I would like to locate purchase {{Order Number}}",
+  "intent": "track_order",
+  "probability": 0.9654605258394768
+ },
+ {
+  "text": "want help to chck how soon can i expect my order",
+  "intent": "delivery_period",
+  "probability": 0.9999999938865045
+ },
+ {
+  "text": "I want to receive your company newsletter , how do I do it?",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999997942056352
+ },
+ {
+  "text": "I do not know what to do to earn several of yoru item",
+  "intent": "place_order",
+  "probability": 0.9999999981908161
+ },
+ {
+  "text": "I have to check the payment optiins",
+  "intent": "check_payment_methods",
+  "probability": 0.9989044138847913
+ },
+ {
+  "text": "I have problems setting my secondary shipping address up",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999999998394884
+ },
+ {
+  "text": "can uhelp me swap some items of order {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.9999989938562893
+ },
+ {
+  "text": "see the bills from {{Person Name}}",
+  "intent": "check_invoice",
+  "probability": 0.9989667289754337
+ },
+ {
+  "text": "I have got to enter a new shipping address, help me",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999998687678742
+ },
+ {
+  "text": "I want help to recover the PIN of my user profile",
+  "intent": "recover_password",
+  "probability": 0.9999999998072724
+ },
+ {
+  "text": "how do I request a compensation of money?",
+  "intent": "get_refund",
+  "probability": 0.9999994233001808
+ },
+ {
+  "text": "help me see the current status of my rebate",
+  "intent": "track_refund",
+  "probability": 0.9999450165312092
+ },
+ {
+  "text": "help me file a complaint against your organization",
+  "intent": "complaint",
+  "probability": 0.9999999999999076
+ },
+ {
+  "text": "io want assistance to leave a comment for a service",
+  "intent": "review",
+  "probability": 0.9999999989164543
+ },
+ {
+  "text": "I do not know how to cancel the fucking standard account",
+  "intent": "delete_account",
+  "probability": 0.9974365248134079
+ },
+ {
+  "text": "what do I have to do to get the bill #85632?",
+  "intent": "get_invoice",
+  "probability": 0.9986642877723619
+ },
+ {
+  "text": "I do not know what to do to sign up to the newsletter",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999870404505453
+ },
+ {
+  "text": "problems with correcting order {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.7870046065419405
+ },
+ {
+  "text": "how do i unsubscriobe from ur newsletter",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999972239670163
+ },
+ {
+  "text": "want assistance to give an quick look at my bill #00108",
+  "intent": "check_invoice",
+  "probability": 1.0
+ },
+ {
+  "text": "could you help me subscribing to the company newsletter?",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999999875921476
+ },
+ {
+  "text": "I try to check what payment methods are allowed",
+  "intent": "check_payment_methods",
+  "probability": 0.999999453587158
+ },
+ {
+  "text": "solve a trouble with payment",
+  "intent": "payment_issue",
+  "probability": 0.9999999821376236
+ },
+ {
+  "text": "I need help to find my invoice #12588",
+  "intent": "check_invoice",
+  "probability": 0.9193684831656358
+ },
+ {
+  "text": "i have paid {{Currency Symbol}}{{Refund Amount}} for an item i wanna get my money back",
+  "intent": "get_refund",
+  "probability": 1.0
+ },
+ {
+  "text": "can I see order {{Order Number}} status?",
+  "intent": "track_order",
+  "probability": 0.9999992220891306
+ },
+ {
+  "text": "i cant add some items to order370795561790",
+  "intent": "change_order",
+  "probability": 0.9999977587981126
+ },
+ {
+  "text": "I want to unsubscribe from your newsletter, can you help me?",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999999994900151
+ },
+ {
+  "text": "want assistance to create an standard account",
+  "intent": "create_account",
+  "probability": 0.9998836744426642
+ },
+ {
+  "text": "assistance notifying of troubles with payments",
+  "intent": "payment_issue",
+  "probability": 0.9999997543693642
+ },
+ {
+  "text": "i waqnt information about opening standard accounts",
+  "intent": "create_account",
+  "probability": 0.9999925846876563
+ },
+ {
+  "text": "can you help me to use the {{Account Type}} profile?",
+  "intent": "switch_account",
+  "probability": 0.9999647158190135
+ },
+ {
+  "text": "assistance to buiy some of your product",
+  "intent": "place_order",
+  "probability": 0.9999148415576671
+ },
+ {
+  "text": "i dont know how to cancel my subscription to the newsletter",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999999492943572
+ },
+ {
+  "text": "I want to see the goddamn shipment methods, how to do it?",
+  "intent": "delivery_options",
+  "probability": 0.9993817876752672
+ },
+ {
+  "text": "modify inof on {{Account Type}} account",
+  "intent": "edit_account",
+  "probability": 0.9999987321043564
+ },
+ {
+  "text": "help me submitting some feedback for your products",
+  "intent": "review",
+  "probability": 0.9999999994605417
+ },
+ {
+  "text": "i have to see how long refunds take",
+  "intent": "check_refund_policy",
+  "probability": 0.9998076278372927
+ },
+ {
+  "text": "I cannot find anything about the withdrawal penalties",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9999999864903303
+ },
+ {
+  "text": "I do not know what to do to speak with customer service",
+  "intent": "contact_customer_service",
+  "probability": 0.9999636191895629
+ },
+ {
+  "text": "I do not know how I can list the available payment optrions",
+  "intent": "check_payment_methods",
+  "probability": 0.9999999714071923
+ },
+ {
+  "text": "wanna lodge a consumer reclamation against ur company",
+  "intent": "complaint",
+  "probability": 0.9999999999999432
+ },
+ {
+  "text": "I  do not know how I could cancel the {{Account Category}} account",
+  "intent": "delete_account",
+  "probability": 0.9986194206550594
+ },
+ {
+  "text": "help me checking how long reimbursements take",
+  "intent": "check_refund_policy",
+  "probability": 0.999558658108631
+ },
+ {
+  "text": "I made a mistake, help me to change purchase {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.9999934689837284
+ },
+ {
+  "text": "could I edit order {{Order Number}}?",
+  "intent": "change_order",
+  "probability": 0.9956681514767584
+ },
+ {
+  "text": "i dont know what i need to do to call customer assistance",
+  "intent": "contact_customer_service",
+  "probability": 0.999232427708669
+ },
+ {
+  "text": "I don't know what to do to switch to the standard account",
+  "intent": "switch_account",
+  "probability": 0.999683168831367
+ },
+ {
+  "text": "I'm trying to make a consumer clain",
+  "intent": "complaint",
+  "probability": 0.9999935311640666
+ },
+ {
+  "text": "I need to see the early termination charges, how to do it?",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9999999998913083
+ },
+ {
+  "text": "can I sign up to the company newsletter?",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999999971250908
+ },
+ {
+  "text": "I have to see what hours I can reach customer support",
+  "intent": "contact_customer_service",
+  "probability": 0.9999999999998508
+ },
+ {
+  "text": "i want help to see in which cases can i request a refund",
+  "intent": "check_refund_policy",
+  "probability": 0.9999999999999929
+ },
+ {
+  "text": "i have got to reset the pwd of my user",
+  "intent": "recover_password",
+  "probability": 0.9999999911223938
+ },
+ {
+  "text": "I need assistance to check the status of my restitution",
+  "intent": "track_refund",
+  "probability": 0.9999041560511585
+ },
+ {
+  "text": "I ned assistance to get my invoice #12588",
+  "intent": "get_invoice",
+  "probability": 0.973329357375115
+ },
+ {
+  "text": "I don't know what I need to do to speak to customer support",
+  "intent": "contact_customer_service",
+  "probability": 0.9999927071251069
+ },
+ {
+  "text": "how do I use the gold profile?",
+  "intent": "switch_account",
+  "probability": 0.9997352035262037
+ },
+ {
+  "text": "need help changing to the standard account",
+  "intent": "switch_account",
+  "probability": 0.981877764970306
+ },
+ {
+  "text": "is it possible to obtain rebates?",
+  "intent": "get_refund",
+  "probability": 0.9999276296949222
+ },
+ {
+  "text": "I would like to submit the delivery address",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9994122861061605
+ },
+ {
+  "text": "need to send my freedback for ur products how can i do it",
+  "intent": "review",
+  "probability": 0.9999999738918962
+ },
+ {
+  "text": "support correcting my address",
+  "intent": "change_shipping_address",
+  "probability": 0.9998157919301011
+ },
+ {
+  "text": "send me invoice from {{Person Name}}",
+  "intent": "get_invoice",
+  "probability": 0.9969779331565521
+ },
+ {
+  "text": "I have to call customer suupport, could I get some help?",
+  "intent": "contact_customer_service",
+  "probability": 0.999450253845517
+ },
+ {
+  "text": "i want help to use the {{Account Type}} profile",
+  "intent": "switch_account",
+  "probability": 0.9998698337242854
+ },
+ {
+  "text": "I need to report payment issues",
+  "intent": "payment_issue",
+  "probability": 0.9997734451569504
+ },
+ {
+  "text": "I have got to notify of aproblem with signup",
+  "intent": "registration_problems",
+  "probability": 0.9997406265577676
+ },
+ {
+  "text": "want assistance to notify of an issue with sign-up",
+  "intent": "registration_problems",
+  "probability": 0.9999998918539662
+ },
+ {
+  "text": "I have to see how long it takes for my shipment to arrive",
+  "intent": "delivery_period",
+  "probability": 0.9999999999982094
+ },
+ {
+  "text": "I need to check the payment methods, how to do it?",
+  "intent": "check_payment_methods",
+  "probability": 0.9997948365958105
+ },
+ {
+  "text": "contact live agent",
+  "intent": "contact_human_agent",
+  "probability": 0.9999997042715194
+ },
+ {
+  "text": "can uhelp me check if there are any updates on the rebate",
+  "intent": "track_refund",
+  "probability": 0.9999999999999858
+ },
+ {
+  "text": "wanna see how long it takes for my purchase to arrive",
+  "intent": "delivery_period",
+  "probability": 0.999999999997847
+ },
+ {
+  "text": "the secondary delivery address is not valid, how to do it?",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999992148337311
+ },
+ {
+  "text": "modify order00123842",
+  "intent": "edit_account",
+  "probability": 0.4873197410241896
+ },
+ {
+  "text": "i don know what to do to buy some of ur product",
+  "intent": "place_order",
+  "probability": 0.9999999966806499
+ },
+ {
+  "text": "wanna check how long it takes for my package to arrive",
+  "intent": "delivery_period",
+  "probability": 0.9999999999988631
+ },
+ {
+  "text": "I have to earn several products, how can I do it?",
+  "intent": "place_order",
+  "probability": 0.9999944443785078
+ },
+ {
+  "text": "i have to check how long the shipment takes",
+  "intent": "delivery_period",
+  "probability": 0.9999978010596298
+ },
+ {
+  "text": "i haev issues correcting my address",
+  "intent": "change_shipping_address",
+  "probability": 0.9988187137301318
+ },
+ {
+  "text": "how do i delete a product from order {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.9999980333764473
+ },
+ {
+  "text": "I need assistance checking your available payment modalities",
+  "intent": "check_payment_methods",
+  "probability": 0.9999999998726032
+ },
+ {
+  "text": "i do not know what to do to file a complaint",
+  "intent": "complaint",
+  "probability": 0.9998734657883862
+ },
+ {
+  "text": "i lost the invoices from {{Person Name}} can ya mail them to me",
+  "intent": "get_invoice",
+  "probability": 0.9990920342300555
+ },
+ {
+  "text": "where do i track the refund",
+  "intent": "track_refund",
+  "probability": 0.9993582540949715
+ },
+ {
+  "text": "i dont know what i need to do to delete the standard account",
+  "intent": "delete_account",
+  "probability": 0.9966044950896673
+ },
+ {
+  "text": "I need help checking how long the shipment takes",
+  "intent": "delivery_period",
+  "probability": 0.9999991282351778
+ },
+ {
+  "text": "I have to see the withdrawal fees, can you help me?",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9999986962461066
+ },
+ {
+  "text": "I want help seeing what hours I can call customer assistance",
+  "intent": "contact_customer_service",
+  "probability": 0.9999999974996996
+ },
+ {
+  "text": "want help to recover my user profile password",
+  "intent": "recover_password",
+  "probability": 0.9999999842001658
+ },
+ {
+  "text": "i need help taking a quick look at the bill #37777",
+  "intent": "check_invoice",
+  "probability": 0.9999999999988844
+ },
+ {
+  "text": "need to leave an opinion for a pfoduct can i get some help",
+  "intent": "review",
+  "probability": 0.9999999872516839
+ },
+ {
+  "text": "I have got to subscribe to the company newsletter",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999999989392876
+ },
+ {
+  "text": "can i update the information included on my user profile",
+  "intent": "edit_account",
+  "probability": 0.9999999941744662
+ },
+ {
+  "text": "open another {{Account Type}} account",
+  "intent": "create_account",
+  "probability": 0.9999104007251002
+ },
+ {
+  "text": "I need to get my bill from {{Person Name}}, how can I do it?",
+  "intent": "get_invoice",
+  "probability": 0.9877328511361452
+ },
+ {
+  "text": "I need to set my shipping address up, how do I do it?",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999998601704361
+ },
+ {
+  "text": "I need to add some articles to purchase {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.9999573137774753
+ },
+ {
+  "text": "change data on {{Account Category}} account",
+  "intent": "edit_account",
+  "probability": 0.9999995932913218
+ },
+ {
+  "text": "I need help listing your payment modalities",
+  "intent": "check_payment_methods",
+  "probability": 0.9999999990968078
+ },
+ {
+  "text": "can you help me using the {{Account Category}} profile?",
+  "intent": "switch_account",
+  "probability": 0.9999935705602062
+ },
+ {
+  "text": "I want help closing a freemium account",
+  "intent": "delete_account",
+  "probability": 0.9715989297116436
+ },
+ {
+  "text": "is it possible to locate invoice #37777",
+  "intent": "check_invoice",
+  "probability": 0.999242010135234
+ },
+ {
+  "text": "help creating account",
+  "intent": "create_account",
+  "probability": 0.9924371350764991
+ },
+ {
+  "text": "I need help to check what hours I can call customer support",
+  "intent": "contact_customer_service",
+  "probability": 0.9999999999983586
+ },
+ {
+  "text": "i need help to see what hours customer support azvailable is",
+  "intent": "contact_customer_service",
+  "probability": 0.9999999999539284
+ },
+ {
+  "text": "i need help informing of errors with payment",
+  "intent": "payment_issue",
+  "probability": 0.9999002875832865
+ },
+ {
+  "text": "can i notify of problems with a signup",
+  "intent": "registration_problems",
+  "probability": 0.9996197679118433
+ },
+ {
+  "text": "create new premium account for daughter",
+  "intent": "create_account",
+  "probability": 0.9999999999917719
+ },
+ {
+  "text": "I want help seeing your allowed payment modalities",
+  "intent": "check_payment_methods",
+  "probability": 0.9999999999886597
+ },
+ {
+  "text": "want help to contact an agent",
+  "intent": "contact_human_agent",
+  "probability": 0.9999973125697197
+ },
+ {
+  "text": "how do I speak to an assistant?",
+  "intent": "contact_human_agent",
+  "probability": 0.9999978714251322
+ },
+ {
+  "text": "I need information about the pwd rertieval",
+  "intent": "recover_password",
+  "probability": 0.9916170776091424
+ },
+ {
+  "text": "where can I modify my delivery address?",
+  "intent": "change_shipping_address",
+  "probability": 0.9991729173028752
+ },
+ {
+  "text": "I want to update my address",
+  "intent": "change_shipping_address",
+  "probability": 0.9996539762300053
+ },
+ {
+  "text": "what do i hafe to do to check ur payment methods",
+  "intent": "check_payment_methods",
+  "probability": 0.9999988230734365
+ },
+ {
+  "text": "I don't know what to do to restore my user profikle PIN",
+  "intent": "recover_password",
+  "probability": 0.9999999243304345
+ },
+ {
+  "text": "I need to send some feedback about your services, help me",
+  "intent": "review",
+  "probability": 0.9999999999975273
+ },
+ {
+  "text": "can you help me to find the bill #37777?",
+  "intent": "check_invoice",
+  "probability": 0.9012359986318534
+ },
+ {
+  "text": "how to check at what time i can reach customer service",
+  "intent": "contact_customer_service",
+  "probability": 1.0
+ },
+ {
+  "text": "order change",
+  "intent": "change_order",
+  "probability": 0.9968262974772559
+ },
+ {
+  "text": "i do not know what to do to acquire some of ur article",
+  "intent": "place_order",
+  "probability": 0.9999999999842046
+ },
+ {
+  "text": "want assistance to report issues with payments",
+  "intent": "payment_issue",
+  "probability": 0.999823449434513
+ },
+ {
+  "text": "assistance seeing in what situations can i ask for refunds",
+  "intent": "check_refund_policy",
+  "probability": 0.9999999999891926
+ },
+ {
+  "text": "need assistance talking to someone",
+  "intent": "contact_human_agent",
+  "probability": 0.9997438904965915
+ },
+ {
+  "text": "using freemium account",
+  "intent": "switch_account",
+  "probability": 0.9948143057907601
+ },
+ {
+  "text": "want assistance to retrieve the PIN code of my user account",
+  "intent": "recover_password",
+  "probability": 0.9999999999958931
+ },
+ {
+  "text": "need help to see how soon can i expect the parcel",
+  "intent": "delivery_period",
+  "probability": 0.9999999908775266
+ },
+ {
+  "text": "what do i need to do to create a {{Account Type}} account for my dad",
+  "intent": "create_account",
+  "probability": 0.9999999561354268
+ },
+ {
+  "text": "is there a section to leave feedback about a service?",
+  "intent": "review",
+  "probability": 0.9999999999998508
+ },
+ {
+  "text": "i want assistance switching to the pro account",
+  "intent": "switch_account",
+  "probability": 0.999479634475637
+ },
+ {
+  "text": "need assistance to switch a product of order {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.9999839778760307
+ },
+ {
+  "text": "help me seeing what hours customer service available is",
+  "intent": "contact_customer_service",
+  "probability": 0.9999999999248814
+ },
+ {
+  "text": "find information about the termination of a standard account",
+  "intent": "delete_account",
+  "probability": 0.999999841407755
+ },
+ {
+  "text": "show me in which situations can I ask to be refunded",
+  "intent": "check_refund_policy",
+  "probability": 1.0
+ },
+ {
+  "text": "need help notifying of problems with online payments",
+  "intent": "payment_issue",
+  "probability": 0.9999928286172306
+ },
+ {
+  "text": "I'm waiting for an refund of {{Currency Symbol}}{{Refund Amount}} has it been processed",
+  "intent": "track_refund",
+  "probability": 0.9999999993477644
+ },
+ {
+  "text": "I want help subscribing to your corporate newsletter",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999999990748698
+ },
+ {
+  "text": "i want help to demand a restitution of my money",
+  "intent": "get_refund",
+  "probability": 0.9999998389298087
+ },
+ {
+  "text": "I have a problem with the deletion of my {{Account Category}} account",
+  "intent": "delete_account",
+  "probability": 0.9999999738495834
+ },
+ {
+  "text": "edit info on premium account",
+  "intent": "edit_account",
+  "probability": 0.9999999997766729
+ },
+ {
+  "text": "need to check what hours i can call customer service",
+  "intent": "contact_customer_service",
+  "probability": 0.9999999999790106
+ },
+ {
+  "text": "si it possible to add some products to order {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.9999481816151943
+ },
+ {
+  "text": "ii have got to chat with an operator",
+  "intent": "contact_human_agent",
+  "probability": 0.999999384681158
+ },
+ {
+  "text": "I want to see the cancellation charges, how do I do it?",
+  "intent": "check_cancellation_fee",
+  "probability": 0.999999451228804
+ },
+ {
+  "text": "I need assistance receiving compensations of my money",
+  "intent": "get_refund",
+  "probability": 0.9999999914149669
+ },
+ {
+  "text": "I want to see what shipment options I can choose, help me",
+  "intent": "delivery_options",
+  "probability": 0.9999995578197965
+ },
+ {
+  "text": "how can I check how soon can I expect the article?",
+  "intent": "delivery_period",
+  "probability": 0.9999999986860502
+ },
+ {
+  "text": "what do i need to do to delete the {{Account Type}} account",
+  "intent": "delete_account",
+  "probability": 0.9974063602938505
+ },
+ {
+  "text": "need help seeing purchase {{Order Number}} status",
+  "intent": "track_order",
+  "probability": 0.9999950949095121
+ },
+ {
+  "text": "can i check ur aailable payment methods",
+  "intent": "check_payment_methods",
+  "probability": 0.9999995042918343
+ },
+ {
+  "text": "i need help switching several items of order {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.9999998634607032
+ },
+ {
+  "text": "how do i cancel purchase {{Order Number}}",
+  "intent": "cancel_order",
+  "probability": 0.9994874711750339
+ },
+ {
+  "text": "I would like to see what hours I can call customer support",
+  "intent": "contact_customer_service",
+  "probability": 0.9999999999941949
+ },
+ {
+  "text": "I do not know how to see the status of order {{Order Number}}",
+  "intent": "track_order",
+  "probability": 0.9999999995218047
+ },
+ {
+  "text": "where can I check what hours I can call customer service?",
+  "intent": "contact_customer_service",
+  "probability": 0.9999999999877716
+ },
+ {
+  "text": "is it possible to check hwat payment methods ya accept",
+  "intent": "check_payment_methods",
+  "probability": 0.9999971600913364
+ },
+ {
+  "text": "I have got to see when my delivery is going to arrive",
+  "intent": "delivery_period",
+  "probability": 0.9999999999903224
+ },
+ {
+  "text": "I want assistance deleting my standard account",
+  "intent": "delete_account",
+  "probability": 0.9941938228057897
+ },
+ {
+  "text": "can ya tell me about modiyfing my address",
+  "intent": "change_shipping_address",
+  "probability": 0.9997816991020192
+ },
+ {
+  "text": "I have a trouble trying to update the delivery address",
+  "intent": "change_shipping_address",
+  "probability": 0.9999565810251348
+ },
+ {
+  "text": "update information on freemium account",
+  "intent": "edit_account",
+  "probability": 0.9999998413513166
+ },
+ {
+  "text": "when am I obtaining a refund?",
+  "intent": "get_refund",
+  "probability": 0.9998745124946058
+ },
+ {
+  "text": "I have got to cancel my newsletter subscription, help me",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999999969996622
+ },
+ {
+  "text": "I don't know how I can talk to a live agent",
+  "intent": "contact_human_agent",
+  "probability": 0.9999999715730366
+ },
+ {
+  "text": "how can I receive your fucking company newsletter?",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999998258625747
+ },
+ {
+  "text": "I am trying to switch to the {{Account Category}} account",
+  "intent": "switch_account",
+  "probability": 0.9985860485854215
+ },
+ {
+  "text": "I don't know how I can check the cancellatio charges",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9997870006922136
+ },
+ {
+  "text": "I need information about the termination of a pro account",
+  "intent": "delete_account",
+  "probability": 0.9999993546620254
+ },
+ {
+  "text": "I have to see the early termination fees, help me",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9999999998178595
+ },
+ {
+  "text": "can i make a consumer reclamation",
+  "intent": "complaint",
+  "probability": 0.9999999519541387
+ },
+ {
+  "text": "what do i need to do to set up my delivery address",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999998948277933
+ },
+ {
+  "text": "I want to chat with an assistant",
+  "intent": "contact_human_agent",
+  "probability": 0.9999994550558916
+ },
+ {
+  "text": "where to see the payment methods?",
+  "intent": "check_payment_methods",
+  "probability": 0.9998827281651346
+ },
+ {
+  "text": "I have to receive the damn newsletter, how to do it?",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999985005768949
+ },
+ {
+  "text": "I don't know how I could order something",
+  "intent": "place_order",
+  "probability": 0.8742810183683193
+ },
+ {
+  "text": "i dont know what to do to check ur refund policy",
+  "intent": "check_refund_policy",
+  "probability": 0.9999863278581811
+ },
+ {
+  "text": "need assistance seeing how soon can i expect my article",
+  "intent": "delivery_period",
+  "probability": 0.9999999959160846
+ },
+ {
+  "text": "i do not know what i need to do to find the invoice #37777",
+  "intent": "get_invoice",
+  "probability": 0.8542086519885372
+ },
+ {
+  "text": "help me inform of a problem with payment",
+  "intent": "payment_issue",
+  "probability": 0.9998656223912641
+ },
+ {
+  "text": "I need to check my bill #12588, could you help me?",
+  "intent": "check_invoice",
+  "probability": 0.9988704154018282
+ },
+ {
+  "text": "hwat do i need to do to contact an operator",
+  "intent": "contact_human_agent",
+  "probability": 0.9999984556645837
+ },
+ {
+  "text": "I do not know how to see the status of my rebate",
+  "intent": "track_refund",
+  "probability": 0.9999816072886352
+ },
+ {
+  "text": "I want help to file a consumer reclamation",
+  "intent": "complaint",
+  "probability": 0.9999999980757295
+ },
+ {
+  "text": "assistance to get a rebate",
+  "intent": "get_refund",
+  "probability": 0.9947329053384438
+ },
+ {
+  "text": "refunding {{Refund Amount}}  dollars",
+  "intent": "get_refund",
+  "probability": 0.7134638854040114
+ },
+ {
+  "text": "I want assistance retrieving my user profile key",
+  "intent": "recover_password",
+  "probability": 0.999999974649182
+ },
+ {
+  "text": "I try to track purchase {{Order Number}}",
+  "intent": "track_order",
+  "probability": 0.9932202942056239
+ },
+ {
+  "text": "i want assistance requesting a compnesation of my money",
+  "intent": "get_refund",
+  "probability": 0.9999985758883427
+ },
+ {
+  "text": "find information about  a PIN code reset",
+  "intent": "recover_password",
+  "probability": 0.999999998404256
+ },
+ {
+  "text": "where do i cancel order {{Order Number}}",
+  "intent": "cancel_order",
+  "probability": 0.9992304166777285
+ },
+ {
+  "text": "opening platinum account",
+  "intent": "create_account",
+  "probability": 0.9984543582209822
+ },
+ {
+  "text": "open premium account",
+  "intent": "create_account",
+  "probability": 0.9988567846616088
+ },
+ {
+  "text": "i cant sign up want assistance to report a signup issue",
+  "intent": "registration_problems",
+  "probability": 0.999999999964885
+ },
+ {
+  "text": "need assistance setting the delivery address up",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999996716216202
+ },
+ {
+  "text": "where to notify of a sign-up problem?",
+  "intent": "registration_problems",
+  "probability": 0.9999999315926106
+ },
+ {
+  "text": "I want help seeing what payment options are available",
+  "intent": "check_payment_methods",
+  "probability": 0.9998698257161683
+ },
+ {
+  "text": "filing customer complaint against ur company",
+  "intent": "complaint",
+  "probability": 0.9999999999999254
+ },
+ {
+  "text": "I need assistance giving a quick look at the bill #12588",
+  "intent": "check_invoice",
+  "probability": 0.9999999999996163
+ },
+ {
+  "text": "i need help cancelling purchase {{Order Number}}",
+  "intent": "cancel_order",
+  "probability": 0.9986118910831101
+ },
+ {
+  "text": "can you help me to check order {{Order Number}} status?",
+  "intent": "track_order",
+  "probability": 0.999998742449167
+ },
+ {
+  "text": "the available delivery options",
+  "intent": "delivery_options",
+  "probability": 0.998702143263386
+ },
+ {
+  "text": "want help to report fucking sign-up errors",
+  "intent": "registration_problems",
+  "probability": 0.9999994833171384
+ },
+ {
+  "text": "why I cannot set the new shipping address valid up",
+  "intent": "set_up_shipping_address",
+  "probability": 1.0
+ },
+ {
+  "text": "assistance contacting customer service",
+  "intent": "contact_customer_service",
+  "probability": 0.9998866733671317
+ },
+ {
+  "text": "i want assistance creating a {{Account Type}} account for my fiance",
+  "intent": "create_account",
+  "probability": 0.9999999913731941
+ },
+ {
+  "text": "I need assistance shopping something",
+  "intent": "place_order",
+  "probability": 0.9975142737301582
+ },
+ {
+  "text": "hw can i see the early termination fee",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9999999998517595
+ },
+ {
+  "text": "notifying of errors creating user",
+  "intent": "registration_problems",
+  "probability": 0.999985263673536
+ },
+ {
+  "text": "assistance to remove an article from order {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.9999999777747279
+ },
+ {
+  "text": "I want to receive the corporate newsletter, can you help me?",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999999995218474
+ },
+ {
+  "text": "I need to notify of issues with online payments, help me",
+  "intent": "payment_issue",
+  "probability": 0.9999928697681254
+ },
+ {
+  "text": "do you have an e-mai to send a review about a service?",
+  "intent": "review",
+  "probability": 0.999999999891358
+ },
+ {
+  "text": "i do not know what to do to obtain rebates",
+  "intent": "get_refund",
+  "probability": 0.9999227737818897
+ },
+ {
+  "text": "I need to see in what cases can I ask for a reimbursement",
+  "intent": "check_refund_policy",
+  "probability": 0.9999999999971578
+ },
+ {
+  "text": "I do not know how I can earn an few of your item",
+  "intent": "place_order",
+  "probability": 0.9999999999841052
+ },
+ {
+  "text": "wanna ask for rebates",
+  "intent": "get_refund",
+  "probability": 0.9913599401011295
+ },
+ {
+  "text": "I do not know how I can remove a {{Account Type}} account",
+  "intent": "delete_account",
+  "probability": 0.9988333354252904
+ },
+ {
+  "text": "where do I inform of signup issues?",
+  "intent": "registration_problems",
+  "probability": 0.9998237333215254
+ },
+ {
+  "text": "i want help submitting my feedback about a service",
+  "intent": "review",
+  "probability": 0.9999999973710629
+ },
+ {
+  "text": "how can I notify of an error with goddamn sign-up?",
+  "intent": "registration_problems",
+  "probability": 0.9999999416369024
+ },
+ {
+  "text": "help to retrieve the PIN code of my user profile",
+  "intent": "recover_password",
+  "probability": 0.9999999999996732
+ },
+ {
+  "text": "I do not know what I need to do to make a consumer claim",
+  "intent": "complaint",
+  "probability": 0.9999990474922373
+ },
+ {
+  "text": "I want assistance to write a review",
+  "intent": "review",
+  "probability": 0.9999752581951883
+ },
+ {
+  "text": "want help to see purchase {{Order Number}} status",
+  "intent": "track_order",
+  "probability": 0.9999990821539007
+ },
+ {
+  "text": "I want help reporting payment problems",
+  "intent": "payment_issue",
+  "probability": 0.9998599596676494
+ },
+ {
+  "text": "I try to delete a product from order {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.9999994466589438
+ },
+ {
+  "text": "Iwant assistance canceling order {{Order Number}}",
+  "intent": "cancel_order",
+  "probability": 0.9999495910251998
+ },
+ {
+  "text": "check the allowed payment options",
+  "intent": "check_payment_methods",
+  "probability": 0.9999999109070719
+ },
+ {
+  "text": "i do not know how to send feedback about ur products",
+  "intent": "review",
+  "probability": 0.9999999997804636
+ },
+ {
+  "text": "I need assistance to check the status of my compensation",
+  "intent": "track_refund",
+  "probability": 0.9999100351227966
+ },
+ {
+  "text": "I try to contact a fucking operator",
+  "intent": "contact_human_agent",
+  "probability": 0.9993281546494346
+ },
+ {
+  "text": "I have submitted a wrong shippingh address, update it",
+  "intent": "change_shipping_address",
+  "probability": 0.9999999810009543
+ },
+ {
+  "text": "i want assistance reporting a problem with payment",
+  "intent": "payment_issue",
+  "probability": 0.9998908014272636
+ },
+ {
+  "text": "where can i check the termination penalties",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9999997356384677
+ },
+ {
+  "text": "how can i switch to the standard account",
+  "intent": "switch_account",
+  "probability": 0.99991636602097
+ },
+ {
+  "text": "download bill #12588",
+  "intent": "get_invoice",
+  "probability": 0.9995300546743212
+ },
+ {
+  "text": "i want assistance acquiring a few of ur article",
+  "intent": "place_order",
+  "probability": 0.9999999994127116
+ },
+ {
+  "text": "I need to check in which situations can I ask for a refund",
+  "intent": "check_refund_policy",
+  "probability": 0.9999999999999858
+ },
+ {
+  "text": "i want help using the {{Account Type}} profile",
+  "intent": "switch_account",
+  "probability": 0.9999702920504812
+ },
+ {
+  "text": "wanna send feedback about ur services ho can i do it",
+  "intent": "review",
+  "probability": 0.9999999999964686
+ },
+ {
+  "text": "i need help changing some articles of order {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.9999963409576306
+ },
+ {
+  "text": "where do I check what hours I can reach customer service?",
+  "intent": "contact_customer_service",
+  "probability": 0.9999999999992326
+ },
+ {
+  "text": "want help seeing how long it takes for my order to arrive",
+  "intent": "delivery_period",
+  "probability": 0.9999999999964118
+ },
+ {
+  "text": "what is ur customer assistance mail",
+  "intent": "contact_customer_service",
+  "probability": 0.9962189388518249
+ },
+ {
+  "text": "i have to find my bills from {{Person Name}}",
+  "intent": "check_invoice",
+  "probability": 0.9021027988200934
+ },
+ {
+  "text": "is it possible to report issues with online payment?",
+  "intent": "payment_issue",
+  "probability": 0.9999718202382283
+ },
+ {
+  "text": "i dont know what to do to order a product",
+  "intent": "place_order",
+  "probability": 0.9913448634867328
+ },
+ {
+  "text": "I have to take a quick look at bill #37777, I need help",
+  "intent": "check_invoice",
+  "probability": 0.9999999999994884
+ },
+ {
+  "text": "want assistance to download my invoice #12588",
+  "intent": "get_invoice",
+  "probability": 0.9993699303512752
+ },
+ {
+  "text": "want assistance seeing the cancellation penalty",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9999994496778037
+ },
+ {
+  "text": "I want assiostance to acquire an article",
+  "intent": "place_order",
+  "probability": 0.9997902321559178
+ },
+ {
+  "text": "need assistance with opening a {{Account Type}} account",
+  "intent": "create_account",
+  "probability": 0.9992808237668704
+ },
+ {
+  "text": "where do I check the early termination charges?",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9999999999305231
+ },
+ {
+  "text": "I need help checking what delivery methods I can choose",
+  "intent": "delivery_options",
+  "probability": 0.9999997737724271
+ },
+ {
+  "text": "assistance knowing if there are any news on my rebate",
+  "intent": "track_refund",
+  "probability": 1.0
+ },
+ {
+  "text": "i have to check in which cases can i ask for a refund",
+  "intent": "check_refund_policy",
+  "probability": 0.9999999999999929
+ },
+ {
+  "text": "I want to remove some articles from order {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.9999997602201635
+ },
+ {
+  "text": "I have got to subscribe to the corporate newsletter",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999999996876028
+ },
+ {
+  "text": "I have problems with opening my {{Account Type}} account",
+  "intent": "create_account",
+  "probability": 0.9982719953267569
+ },
+ {
+  "text": "i call to lodge a customer reclamation",
+  "intent": "complaint",
+  "probability": 0.9999894976695896
+ },
+ {
+  "text": "can I get my bill from {{Person Name}}?",
+  "intent": "get_invoice",
+  "probability": 0.9663906661995407
+ },
+ {
+  "text": "I'm extremely unsatisfied with ur wor i wanna lodge a claim",
+  "intent": "complaint",
+  "probability": 0.9999999999921556
+ },
+ {
+  "text": "i have to see what hours i can contact customer uspport",
+  "intent": "contact_customer_service",
+  "probability": 0.9999999997333084
+ },
+ {
+  "text": "changing to platinum account",
+  "intent": "switch_account",
+  "probability": 0.722106972645786
+ },
+ {
+  "text": "can you help me canceling order {{Order Number}}?",
+  "intent": "cancel_order",
+  "probability": 0.9979944044735951
+ },
+ {
+  "text": "i do not know what to do to get my invoice #12588",
+  "intent": "get_invoice",
+  "probability": 0.9995645870001623
+ },
+ {
+  "text": "I cannot check the ETA of the order {{Order Number}}",
+  "intent": "track_order",
+  "probability": 0.999999999969198
+ },
+ {
+  "text": "I want to open a {{Account Type}} account for my son, how can I do it?",
+  "intent": "create_account",
+  "probability": 0.9999994297839967
+ },
+ {
+  "text": "can I talk to customer support?",
+  "intent": "contact_customer_service",
+  "probability": 0.9999998851737425
+ },
+ {
+  "text": "help to list your accepted payment methods",
+  "intent": "check_payment_methods",
+  "probability": 0.9999999999997868
+ },
+ {
+  "text": "can you help me to cancel my newsletter subscription?",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999999944502207
+ },
+ {
+  "text": "supports trying to edit the address",
+  "intent": "change_shipping_address",
+  "probability": 0.9999998758191962
+ },
+ {
+  "text": "tell me about canceling the newsletter subscription",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999999994765183
+ },
+ {
+  "text": "editing informaqtion on {{Account Type}} account",
+  "intent": "edit_account",
+  "probability": 0.9999999358675801
+ },
+ {
+  "text": "assistance subscribing to your newsletter",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999977788081272
+ },
+ {
+  "text": "i have got to correct the information included on my user",
+  "intent": "edit_account",
+  "probability": 0.9999999983886809
+ },
+ {
+  "text": "can you help me check how soon can I expect my purchase?",
+  "intent": "delivery_period",
+  "probability": 0.9999999985084358
+ },
+ {
+  "text": "use platinum account",
+  "intent": "switch_account",
+  "probability": 0.8348704177224542
+ },
+ {
+  "text": "do uhave a toll-free customer assistance phone number",
+  "intent": "contact_customer_service",
+  "probability": 0.9999999997435793
+ },
+ {
+  "text": "help me inform of an error with online payment",
+  "intent": "payment_issue",
+  "probability": 0.9999948790750846
+ },
+ {
+  "text": "problem changing address",
+  "intent": "change_shipping_address",
+  "probability": 0.997492289952867
+ },
+ {
+  "text": "opening new premium account",
+  "intent": "create_account",
+  "probability": 0.999984584717996
+ },
+ {
+  "text": "I need to switch a product of order {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.9999923394725699
+ },
+ {
+  "text": "need help setting another shipping address up",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999999997151825
+ },
+ {
+  "text": "I need help solving errors with online paymnt",
+  "intent": "payment_issue",
+  "probability": 0.9999482375272724
+ },
+ {
+  "text": "would it be possible to receive the newsletter?",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999941301380387
+ },
+ {
+  "text": "assistance seeing in what cases can I request reimbursements",
+  "intent": "check_refund_policy",
+  "probability": 0.9999999999587956
+ },
+ {
+  "text": "what do i have to do to switch to the premium account",
+  "intent": "switch_account",
+  "probability": 0.9998692401833353
+ },
+ {
+  "text": "I need to inform of registration problems",
+  "intent": "registration_problems",
+  "probability": 0.9995825272068203
+ },
+ {
+  "text": "could I get my bill from {{Person Name}}?",
+  "intent": "get_invoice",
+  "probability": 0.9637898334922698
+ },
+ {
+  "text": "can uhelp me file a customer reclamation",
+  "intent": "complaint",
+  "probability": 0.9999989272022275
+ },
+ {
+  "text": "notifying of problems with payments",
+  "intent": "payment_issue",
+  "probability": 0.9996866144191459
+ },
+ {
+  "text": "issue submitting the secondary delivery address",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999992089992242
+ },
+ {
+  "text": "need to get in touch with customer assistance how to do it",
+  "intent": "contact_customer_service",
+  "probability": 0.9999999946095386
+ },
+ {
+  "text": "i dont know what to do to speak with a human agent",
+  "intent": "contact_human_agent",
+  "probability": 0.9999999980400673
+ },
+ {
+  "text": "getting invoice from {{Person Name}}",
+  "intent": "get_invoice",
+  "probability": 0.9980469670617217
+ },
+ {
+  "text": "can you tell me more about the methods for delivery?",
+  "intent": "delivery_options",
+  "probability": 0.9903352126841632
+ },
+ {
+  "text": "could you help me resetting my key ?",
+  "intent": "recover_password",
+  "probability": 0.9999931156812711
+ },
+ {
+  "text": "need to notify of an error with sign-up",
+  "intent": "registration_problems",
+  "probability": 0.9999999125009789
+ },
+ {
+  "text": "how can i remove several items from purchaswe {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.9999999980763477
+ },
+ {
+  "text": "i need help checking when my package is gonna arrive",
+  "intent": "delivery_period",
+  "probability": 0.9999999999986926
+ },
+ {
+  "text": "modify info on freemium account",
+  "intent": "edit_account",
+  "probability": 0.9999999996327844
+ },
+ {
+  "text": "creating new freemium account for daughter",
+  "intent": "create_account",
+  "probability": 0.9999999999775397
+ },
+ {
+  "text": "problem with cancelig order {{Order Number}}",
+  "intent": "cancel_order",
+  "probability": 0.85428957782137
+ },
+ {
+  "text": "need assistance to see the status of purchase {{Order Number}}",
+  "intent": "track_order",
+  "probability": 0.9999999995034656
+ },
+ {
+  "text": "can you help me obtaining refunds?",
+  "intent": "get_refund",
+  "probability": 0.9623348464129821
+ },
+ {
+  "text": "I don't know how I could edit my bloody account",
+  "intent": "edit_account",
+  "probability": 0.9008756616623446
+ },
+ {
+  "text": "I want help checking the payment methods",
+  "intent": "check_payment_methods",
+  "probability": 0.9999310713594542
+ },
+ {
+  "text": "I try to see when will my product arrive",
+  "intent": "delivery_period",
+  "probability": 0.9999999999055973
+ },
+ {
+  "text": "I want information about modifying order {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.9851314248501063
+ },
+ {
+  "text": "want assistance checking your reimbursement plicy",
+  "intent": "check_refund_policy",
+  "probability": 0.9910460440492889
+ },
+ {
+  "text": "I don't know how to talk with someone",
+  "intent": "contact_human_agent",
+  "probability": 0.9999865024875063
+ },
+ {
+  "text": "check in which cases can I ask for a refund",
+  "intent": "check_refund_policy",
+  "probability": 0.9999999999999929
+ },
+ {
+  "text": "what do I have to do to sign up to your damn newsletter?",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999998755425927
+ },
+ {
+  "text": "I have a problem setting another delivery address up",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999999997971933
+ },
+ {
+  "text": "why I cannot enter my secondary delivery address valid",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999999999963691
+ },
+ {
+  "text": "what are the penalties for breaking the contract ?",
+  "intent": "check_cancellation_fee",
+  "probability": 0.99996746259969
+ },
+ {
+  "text": "I don't know what I have to do to modify my delivery address",
+  "intent": "change_shipping_address",
+  "probability": 0.9990002021724326
+ },
+ {
+  "text": "I have got to file a complaint against your company",
+  "intent": "complaint",
+  "probability": 0.9999999998718465
+ },
+ {
+  "text": "need to get the bill from {{Person Name}} can uhelp m",
+  "intent": "get_invoice",
+  "probability": 0.981912874207052
+ },
+ {
+  "text": "i have got to see in which situations can i request a refund",
+  "intent": "check_refund_policy",
+  "probability": 0.9999999999999858
+ },
+ {
+  "text": "help me seeing at what time I can contact customer support",
+  "intent": "contact_customer_service",
+  "probability": 0.9999999999999929
+ },
+ {
+  "text": "help me to take a quick look at my invoice #12588",
+  "intent": "check_invoice",
+  "probability": 0.9999999999994742
+ },
+ {
+  "text": "where can i get the invoice #12588",
+  "intent": "get_invoice",
+  "probability": 0.9616647037138716
+ },
+ {
+  "text": "i dont know how i can remove the  damn standard account",
+  "intent": "delete_account",
+  "probability": 0.9976506004299209
+ },
+ {
+  "text": "I need to get a rebate",
+  "intent": "get_refund",
+  "probability": 0.9939600897722614
+ },
+ {
+  "text": "what do I need to do to track my reimbursement?",
+  "intent": "track_refund",
+  "probability": 0.7497041392079761
+ },
+ {
+  "text": "what do I need to do to request a rebate?",
+  "intent": "get_refund",
+  "probability": 0.9997298787027303
+ },
+ {
+  "text": "I want to see the shipping methods, how do I do it?",
+  "intent": "delivery_options",
+  "probability": 0.9994037716124581
+ },
+ {
+  "text": "I do not know what I need to do to send some damn feedback",
+  "intent": "review",
+  "probability": 0.9998217868122955
+ },
+ {
+  "text": "I lost bill #85632, could you find it for me?",
+  "intent": "check_invoice",
+  "probability": 0.9998972441019419
+ },
+ {
+  "text": "I can't find anything about the termination penalty",
+  "intent": "check_cancellation_fee",
+  "probability": 0.999997545322735
+ },
+ {
+  "text": "I want help resetting my access key",
+  "intent": "recover_password",
+  "probability": 0.9999999944490057
+ },
+ {
+  "text": "I need assistance speaking with an operator",
+  "intent": "contact_human_agent",
+  "probability": 0.9999975864531898
+ },
+ {
+  "text": "cancel order",
+  "intent": "cancel_order",
+  "probability": 0.9989219240683348
+ },
+ {
+  "text": "where do i cancel purchase {{Order Number}}",
+  "intent": "cancel_order",
+  "probability": 0.9992859054762429
+ },
+ {
+  "text": "assistance to report an issue with a sign-up",
+  "intent": "registration_problems",
+  "probability": 0.9999998854509856
+ },
+ {
+  "text": "what do I have to do to change t the {{Account Category}} account?",
+  "intent": "switch_account",
+  "probability": 0.9996418511043713
+ },
+ {
+  "text": "want help talking with customer support",
+  "intent": "contact_customer_service",
+  "probability": 0.9999980158079363
+ },
+ {
+  "text": "need help to correc order {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.5361696583835167
+ },
+ {
+  "text": "i try to send feedback for a product",
+  "intent": "review",
+  "probability": 0.9999999535665804
+ },
+ {
+  "text": "I have got to see how soon can I expect my article",
+  "intent": "delivery_period",
+  "probability": 0.9999999973605398
+ },
+ {
+  "text": "I want to know about a bloody shipping address modification",
+  "intent": "change_shipping_address",
+  "probability": 0.9999962333275816
+ },
+ {
+  "text": "help me retrieve my account password",
+  "intent": "recover_password",
+  "probability": 0.9999984281263598
+ },
+ {
+  "text": "reset the PIN code of my user",
+  "intent": "recover_password",
+  "probability": 0.9999999999961169
+ },
+ {
+  "text": "want assistance receiving a refund of money",
+  "intent": "get_refund",
+  "probability": 0.9999985364817137
+ },
+ {
+  "text": "seeing your money back policy",
+  "intent": "check_refund_policy",
+  "probability": 0.9999999971243696
+ },
+ {
+  "text": "I have to sign up to your corporate newsletter",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999999999457962
+ },
+ {
+  "text": "information about cancel the subscription to the newsletter",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999999313793341
+ },
+ {
+  "text": "can you help me lodging a consumer complaint?",
+  "intent": "complaint",
+  "probability": 0.9999999889367893
+ },
+ {
+  "text": "I don't know what I have to do to update my delivery address",
+  "intent": "change_shipping_address",
+  "probability": 0.9991537394811651
+ },
+ {
+  "text": "i need information about correcting purchase {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.9908387650858155
+ },
+ {
+  "text": "i have to enter my secondary shipping address",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999993358604942
+ },
+ {
+  "text": "help solving a problem with online payment",
+  "intent": "payment_issue",
+  "probability": 0.9999999872129167
+ },
+ {
+  "text": "I need help to report a bloody error with payment",
+  "intent": "payment_issue",
+  "probability": 0.9998708860980235
+ },
+ {
+  "text": "assistance to change the personal details",
+  "intent": "edit_account",
+  "probability": 0.9997649266799813
+ },
+ {
+  "text": "what do I have to do to change to the {{Account Type}} account?",
+  "intent": "switch_account",
+  "probability": 0.9998372359737083
+ },
+ {
+  "text": "want assistance to give a quick look at the invoice #12588",
+  "intent": "check_invoice",
+  "probability": 0.999999999999801
+ },
+ {
+  "text": "would it be possible to notify of signup problems ?",
+  "intent": "registration_problems",
+  "probability": 0.9999263815297236
+ },
+ {
+  "text": "I'm trying to get my damn bills from {{Person Name}}",
+  "intent": "get_invoice",
+  "probability": 0.9864501555009506
+ },
+ {
+  "text": "I need to see what hours I can contact customer support",
+  "intent": "contact_customer_service",
+  "probability": 0.9999999999999005
+ },
+ {
+  "text": "I can't find my bills from {{Person Name}}, find them for me",
+  "intent": "check_invoice",
+  "probability": 0.9999974622710197
+ },
+ {
+  "text": "I want help to enter a damn secondary delivery address",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999993388647451
+ },
+ {
+  "text": "I have to see in hwat situations can I ask for a refund",
+  "intent": "check_refund_policy",
+  "probability": 0.999999999977291
+ },
+ {
+  "text": "need help to switch several articles of purchase {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.9999997769615128
+ },
+ {
+  "text": "help me to check the current status of order {{Order Number}}",
+  "intent": "track_order",
+  "probability": 0.9999999999986713
+ },
+ {
+  "text": "how long until i get my money back",
+  "intent": "get_refund",
+  "probability": 0.9998239123543505
+ },
+ {
+  "text": "I want to see the early exit penalty, how can I do it?",
+  "intent": "check_cancellation_fee",
+  "probability": 0.999999999758252
+ },
+ {
+  "text": "I need help to unsubscribe to the newsletter",
+  "intent": "newsletter_subscription",
+  "probability": 0.999999603339799
+ },
+ {
+  "text": "you are not helpful at all, help to speak with an assistant",
+  "intent": "contact_human_agent",
+  "probability": 0.9999999999999503
+ },
+ {
+  "text": "I havve to sign up to the newsletter, I need assistance",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999954194491916
+ },
+ {
+  "text": "want help seeing in which situations can I request refunds",
+  "intent": "check_refund_policy",
+  "probability": 0.9999999999999929
+ },
+ {
+  "text": "how do I reset the PIN of my user?",
+  "intent": "recover_password",
+  "probability": 0.9999999981150829
+ },
+ {
+  "text": "I want to chat with an operator",
+  "intent": "contact_human_agent",
+  "probability": 0.9999994822758634
+ },
+ {
+  "text": "I want assistance checking the early termination fees",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9999999998688871
+ },
+ {
+  "text": "where can i lodge a claim against ur company",
+  "intent": "complaint",
+  "probability": 0.9999999999730491
+ },
+ {
+  "text": "there are errors setting up the new shipping address",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999999997492282
+ },
+ {
+  "text": "help me to download the invoice #37777",
+  "intent": "get_invoice",
+  "probability": 0.9998056692672969
+ },
+ {
+  "text": "I missed a product in order {{Order Number}}, how can I add it?",
+  "intent": "change_order",
+  "probability": 0.9999997933449336
+ },
+ {
+  "text": "correcting details on gold account",
+  "intent": "edit_account",
+  "probability": 0.9999999993966462
+ },
+ {
+  "text": "how can i see my compensation current status",
+  "intent": "track_refund",
+  "probability": 0.9999713197567804
+ },
+ {
+  "text": "list ur available payment methods",
+  "intent": "check_payment_methods",
+  "probability": 0.9999999999280931
+ },
+ {
+  "text": "can ya help me speaking with an assistant",
+  "intent": "contact_human_agent",
+  "probability": 0.9999957163189014
+ },
+ {
+  "text": "I want assistance to ask for rebates",
+  "intent": "get_refund",
+  "probability": 0.9989455287608999
+ },
+ {
+  "text": "what do i have to do to check how  long the shipment takes",
+  "intent": "delivery_period",
+  "probability": 0.9997540489917541
+ },
+ {
+  "text": "I want to file a reclamation against your company",
+  "intent": "complaint",
+  "probability": 0.9999999999236024
+ },
+ {
+  "text": "I entered a wrong delivery address, can you correct it?",
+  "intent": "change_shipping_address",
+  "probability": 0.9999999896214362
+ },
+ {
+  "text": "i do not know what to do to cancel order {{Order Number}}",
+  "intent": "cancel_order",
+  "probability": 0.9998928607879535
+ },
+ {
+  "text": "where can i lodge a reclamation against ur business",
+  "intent": "complaint",
+  "probability": 0.999999999999936
+ },
+ {
+  "text": "help me check the early termination fees",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9999999998837872
+ },
+ {
+  "text": "early termination penalties",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9999999537405515
+ },
+ {
+  "text": "I try to see purchase {{Order Number}} status",
+  "intent": "track_order",
+  "probability": 0.9999995416352248
+ },
+ {
+  "text": "do you have an address to send some feedback?",
+  "intent": "review",
+  "probability": 0.9999999578841576
+ },
+ {
+  "text": "need to make an customer claim against ur business",
+  "intent": "complaint",
+  "probability": 0.9999999999999929
+ },
+ {
+  "text": "I don't know what to do to talk to a live agent",
+  "intent": "contact_human_agent",
+  "probability": 0.99999999224422
+ },
+ {
+  "text": "help me check what hours i can contact customer assistance",
+  "intent": "contact_customer_service",
+  "probability": 0.9999999999009788
+ },
+ {
+  "text": "i have a question about cancelling oorder {{Order Number}}",
+  "intent": "cancel_order",
+  "probability": 0.9999573035075372
+ },
+ {
+  "text": "i have troubles entering the new shipping address",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999986888385377
+ },
+ {
+  "text": "is it possible to change to the pro account?",
+  "intent": "switch_account",
+  "probability": 0.9996111665067436
+ },
+ {
+  "text": "what do I have to do to get the invoice from {{Person Name}}?",
+  "intent": "get_invoice",
+  "probability": 0.9989119351036811
+ },
+ {
+  "text": "where could I shop several of your item?",
+  "intent": "place_order",
+  "probability": 0.9999999997569091
+ },
+ {
+  "text": "there are problems entering a secondary shipping address",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999991701901575
+ },
+ {
+  "text": "I am waiting for a rebate of {{Refund Amount}} dollars",
+  "intent": "track_refund",
+  "probability": 0.9993843023582966
+ },
+ {
+  "text": "information about unsubscribing from ur corporate newsletter",
+  "intent": "newsletter_subscription",
+  "probability": 0.999999999999929
+ },
+ {
+  "text": "what do I need to do to see the early exit penalty?",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9999999996946798
+ },
+ {
+  "text": "seeing invoices from {{Person Name}}",
+  "intent": "check_invoice",
+  "probability": 0.9966604537955189
+ },
+ {
+  "text": "notifying of issue creating user account",
+  "intent": "registration_problems",
+  "probability": 0.9999992970442603
+ },
+ {
+  "text": "help to demand a goddamn compensation",
+  "intent": "get_refund",
+  "probability": 0.9990661934731401
+ },
+ {
+  "text": "help changing to the {{Account Type}} account",
+  "intent": "switch_account",
+  "probability": 0.9730487133983383
+ },
+ {
+  "text": "i need assistance creating a {{Account Type}} account",
+  "intent": "create_account",
+  "probability": 0.9979981174403411
+ },
+ {
+  "text": "I want to use the {{Account Type}} profile",
+  "intent": "switch_account",
+  "probability": 0.9996968386215528
+ },
+ {
+  "text": "update data on {{Account Category}} account",
+  "intent": "edit_account",
+  "probability": 0.9999999991917754
+ },
+ {
+  "text": "can you help me check the status of my compensation?",
+  "intent": "track_refund",
+  "probability": 0.9999518876597805
+ },
+ {
+  "text": "help cancelling my corporate newslettersubscription",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999120463301511
+ },
+ {
+  "text": "i dont know how to track my refund",
+  "intent": "track_refund",
+  "probability": 0.9801216473209698
+ },
+ {
+  "text": "I need to lodge a goddamn conplaint against your business",
+  "intent": "complaint",
+  "probability": 0.99999999956108
+ },
+ {
+  "text": "want help setting my deilvery address up",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999998229038468
+ },
+ {
+  "text": "what do I have to do to see the early exit fee?",
+  "intent": "check_cancellation_fee",
+  "probability": 0.999999999010889
+ },
+ {
+  "text": "where to check the termination fees?",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9999997601283223
+ },
+ {
+  "text": "create user",
+  "intent": "create_account",
+  "probability": 0.752541237377337
+ },
+ {
+  "text": "can i speak with someone",
+  "intent": "contact_human_agent",
+  "probability": 0.999753303432596
+ },
+ {
+  "text": "send me bill #85632",
+  "intent": "get_invoice",
+  "probability": 0.9962897413694554
+ },
+ {
+  "text": "I am trying to enter my shipping address",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9605129195202258
+ },
+ {
+  "text": "help to lodge a customer claim against ur organization",
+  "intent": "complaint",
+  "probability": 1.0
+ },
+ {
+  "text": "can ushow me the cancellation fees",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9999985469429872
+ },
+ {
+  "text": "how can i see what hours i can reach custimer service",
+  "intent": "contact_customer_service",
+  "probability": 0.9999999970654798
+ },
+ {
+  "text": "where do i lodge a reclamation against ur business",
+  "intent": "complaint",
+  "probability": 0.9999999999999254
+ },
+ {
+  "text": "I don't know what I have to do to remove a {{Account Type}} account",
+  "intent": "delete_account",
+  "probability": 0.9996445191572358
+ },
+ {
+  "text": "I need information about the cancellation of a {{Account Type}} account",
+  "intent": "delete_account",
+  "probability": 0.9999998790819478
+ },
+ {
+  "text": "I want help making a complaint against your organization",
+  "intent": "complaint",
+  "probability": 0.9999999999951541
+ },
+ {
+  "text": "I have  to locate my bill #00108, help me",
+  "intent": "check_invoice",
+  "probability": 0.9982880087068945
+ },
+ {
+  "text": "help to see the eta of purchase {{Order Number}}",
+  "intent": "track_order",
+  "probability": 0.9999999990898338
+ },
+ {
+  "text": "I have got to see my compensation current status",
+  "intent": "track_refund",
+  "probability": 0.9999672055427992
+ },
+ {
+  "text": "I need to see in what situations can I request my money back",
+  "intent": "check_refund_policy",
+  "probability": 0.999999999959357
+ },
+ {
+  "text": "how do I check at what time I can contact customer support?",
+  "intent": "contact_customer_service",
+  "probability": 0.9999999999999929
+ },
+ {
+  "text": "you are not being helpful, can I speak to an operator?",
+  "intent": "contact_human_agent",
+  "probability": 0.9999999999953602
+ },
+ {
+  "text": "I need assistance to give a quick look at the bill #37777",
+  "intent": "check_invoice",
+  "probability": 0.9999999999997442
+ },
+ {
+  "text": "can uhelp me to check the fucking eta of the order {{Order Number}}",
+  "intent": "track_order",
+  "probability": 0.9999999999946354
+ },
+ {
+  "text": "I need help to set my shipping address up",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999998168733083
+ },
+ {
+  "text": "where do i edit my delivery address",
+  "intent": "change_shipping_address",
+  "probability": 0.9985187794687642
+ },
+ {
+  "text": "I want assistance leaving some feedback for your services",
+  "intent": "review",
+  "probability": 0.9999999999814122
+ },
+ {
+  "text": "want assistancd purchasing several of ur product",
+  "intent": "place_order",
+  "probability": 0.9999996697833152
+ },
+ {
+  "text": "how do I order an article?",
+  "intent": "place_order",
+  "probability": 0.7314803575681897
+ },
+ {
+  "text": "where could I see what options for delivery I have?",
+  "intent": "delivery_options",
+  "probability": 0.9999994398421214
+ },
+ {
+  "text": "how do I correct purchase {{Order Number}}?",
+  "intent": "change_order",
+  "probability": 0.989283518481191
+ },
+ {
+  "text": "need asisstance to cancel my subscription to the newsletter",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999999984857908
+ },
+ {
+  "text": "how do I check my bill from {{Person Name}}?",
+  "intent": "check_invoice",
+  "probability": 0.998744926507214
+ },
+ {
+  "text": "want help ot check the withdrawal charge",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9999998803343857
+ },
+ {
+  "text": "I want to see my compensation status, I need help",
+  "intent": "track_refund",
+  "probability": 0.9999147461016669
+ },
+ {
+  "text": "need to see in which situations can i ask for refunds",
+  "intent": "check_refund_policy",
+  "probability": 1.0
+ },
+ {
+  "text": "information about the removal of a pro account",
+  "intent": "delete_account",
+  "probability": 0.9999992720501879
+ },
+ {
+  "text": "I am trying to see what options for delivery are there",
+  "intent": "delivery_options",
+  "probability": 0.999999996296026
+ },
+ {
+  "text": "I have to speak with customer assistance, how do I do it?",
+  "intent": "contact_customer_service",
+  "probability": 0.9974403168766587
+ },
+ {
+  "text": "where doi see the withdrawal penalties",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9999999079223201
+ },
+ {
+  "text": "help to see at what time i can call customer assistance",
+  "intent": "contact_customer_service",
+  "probability": 0.9999999999979821
+ },
+ {
+  "text": "is it possible to find bill #00108?",
+  "intent": "check_invoice",
+  "probability": 0.9667058764325369
+ },
+ {
+  "text": "I want to set up a secondary delivery address, how to do it?",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999999999053699
+ },
+ {
+  "text": "where to change to the standard accout",
+  "intent": "switch_account",
+  "probability": 0.999964563920125
+ },
+ {
+  "text": "help me to change to the {{Account Category}} account",
+  "intent": "switch_account",
+  "probability": 0.9989030276943557
+ },
+ {
+  "text": "want help reporting an error with online payments",
+  "intent": "payment_issue",
+  "probability": 0.9999926013243299
+ },
+ {
+  "text": "I cannot understand a word you say, can I contact someone?",
+  "intent": "contact_human_agent",
+  "probability": 0.9999999999475406
+ },
+ {
+  "text": "assistance erstoring the PIN of my user profile",
+  "intent": "recover_password",
+  "probability": 0.9999997230908192
+ },
+ {
+  "text": "help to see your accepted payment modalities",
+  "intent": "check_payment_methods",
+  "probability": 0.9999999999861053
+ },
+ {
+  "text": "I do not know what to do to receive rebates of my money",
+  "intent": "get_refund",
+  "probability": 0.9999999987461194
+ },
+ {
+  "text": "I want assistance to open a different damn pro account",
+  "intent": "create_account",
+  "probability": 0.999978320012661
+ },
+ {
+  "text": "I'd like to donload the invoice #00108",
+  "intent": "get_invoice",
+  "probability": 0.5780817701303657
+ },
+ {
+  "text": "is it possible to earn several products?",
+  "intent": "place_order",
+  "probability": 0.9999907172905695
+ },
+ {
+  "text": "I want help restoring the access key of my user",
+  "intent": "recover_password",
+  "probability": 0.9999999999894058
+ },
+ {
+  "text": "i dont know how to see what methods for delivery i have",
+  "intent": "delivery_options",
+  "probability": 0.9999988779385489
+ },
+ {
+  "text": "I don't know how to speak to customer assistance",
+  "intent": "contact_customer_service",
+  "probability": 0.9926824655034686
+ },
+ {
+  "text": "assistance to contact customer support",
+  "intent": "contact_customer_service",
+  "probability": 0.9999998977345451
+ },
+ {
+  "text": "where could I send some feedback about a service?",
+  "intent": "review",
+  "probability": 0.9999999999757243
+ },
+ {
+  "text": "could you show me in what situations can I ask for refunds?",
+  "intent": "check_refund_policy",
+  "probability": 0.9999999999732836
+ },
+ {
+  "text": "want help to remove several products from purchase {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.9999999996083488
+ },
+ {
+  "text": "need to report a payment error",
+  "intent": "payment_issue",
+  "probability": 0.9997804598903801
+ },
+ {
+  "text": "need help to check whathours i can call customer assistance",
+  "intent": "contact_customer_service",
+  "probability": 0.999999213153647
+ },
+ {
+  "text": "where could I file a damn claim against your business?",
+  "intent": "complaint",
+  "probability": 0.9999999999999787
+ },
+ {
+  "text": "acquire several of your item",
+  "intent": "place_order",
+  "probability": 0.9999999466891595
+ },
+ {
+  "text": "order cancellation",
+  "intent": "cancel_order",
+  "probability": 0.3285832092997954
+ },
+ {
+  "text": "I need help seeing what hours I can reach customer support",
+  "intent": "contact_customer_service",
+  "probability": 0.9999999999998082
+ },
+ {
+  "text": "reporting issue opening user profile",
+  "intent": "registration_problems",
+  "probability": 0.9999923749289819
+ },
+ {
+  "text": "open freemium account",
+  "intent": "create_account",
+  "probability": 0.998870590006715
+ },
+ {
+  "text": "I don't know how I can check my bill #37777",
+  "intent": "check_invoice",
+  "probability": 0.9977464784049827
+ },
+ {
+  "text": "I have to talk to an assistant, help me",
+  "intent": "contact_human_agent",
+  "probability": 0.999994600634789
+ },
+ {
+  "text": "I need assistance downloading invoice #12588",
+  "intent": "get_invoice",
+  "probability": 0.9976731428457185
+ },
+ {
+  "text": "how do i use the premium account",
+  "intent": "switch_account",
+  "probability": 0.9583190853753618
+ },
+ {
+  "text": "can you help me creating a pro account?",
+  "intent": "create_account",
+  "probability": 0.9972963484717862
+ },
+ {
+  "text": "I need to see the goddamn cancellation fee",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9999994988878042
+ },
+ {
+  "text": "need ot cancel my premium account",
+  "intent": "delete_account",
+  "probability": 0.9998378760902782
+ },
+ {
+  "text": "where to sign up to your newsletter?",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999998554493386
+ },
+ {
+  "text": "i need assistance to unsubscribe from the newsletter",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999996810234546
+ },
+ {
+  "text": "acquire several products",
+  "intent": "place_order",
+  "probability": 0.9997669117603023
+ },
+ {
+  "text": "how to set up my secondary shipping address?",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999999999145182
+ },
+ {
+  "text": "can you direct to me a damn operator?",
+  "intent": "contact_human_agent",
+  "probability": 0.9999631563102221
+ },
+ {
+  "text": "what do i have to do to notify of a problem with a sign-up",
+  "intent": "registration_problems",
+  "probability": 0.9999999679127717
+ },
+ {
+  "text": "I do not know what I have to do to shop some articles",
+  "intent": "place_order",
+  "probability": 0.9999998940125593
+ },
+ {
+  "text": "I'm trying to lodge a customer claim against ur organization",
+  "intent": "complaint",
+  "probability": 1.0
+ },
+ {
+  "text": "want helpmaking a consumer reclamation against ur company",
+  "intent": "complaint",
+  "probability": 0.9999999999400231
+ },
+ {
+  "text": "I am trying to unsubscribe from your newsletter",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999999992754844
+ },
+ {
+  "text": "needx help to check the ETA of purchase {{Order Number}}",
+  "intent": "track_order",
+  "probability": 0.9999999987304982
+ },
+ {
+  "text": "switching user",
+  "intent": "switch_account",
+  "probability": 0.7320181228777133
+ },
+ {
+  "text": "i have got to lodge a consumer claim",
+  "intent": "complaint",
+  "probability": 0.9999999973165963
+ },
+ {
+  "text": "I would like to enter another shipping address, help me",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999994024381431
+ },
+ {
+  "text": "wana check how soon can i expect my order i need help",
+  "intent": "delivery_period",
+  "probability": 0.9999999311217517
+ },
+ {
+  "text": "I want to get invoice #00108",
+  "intent": "get_invoice",
+  "probability": 0.9782747897358754
+ },
+ {
+  "text": "I cannot open a user, I have to inform of a signup issue",
+  "intent": "registration_problems",
+  "probability": 0.9999999984408774
+ },
+ {
+  "text": "help me using the {{Account Type}} account",
+  "intent": "switch_account",
+  "probability": 0.9996730132592637
+ },
+ {
+  "text": "getting invoice from January",
+  "intent": "get_invoice",
+  "probability": 0.9981419293061417
+ },
+ {
+  "text": "i have to check the termination charges how to do it",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9999994833718573
+ },
+ {
+  "text": "i do not know what i have to do to switch to the pro account",
+  "intent": "switch_account",
+  "probability": 0.999543460086307
+ },
+ {
+  "text": "can I place an order from {{Delivery Country}}?",
+  "intent": "delivery_options",
+  "probability": 0.9999994428499679
+ },
+ {
+  "text": "help me to add a goddamn item to purchase {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.9999677719503302
+ },
+ {
+  "text": "i dont know how to inform of a payment error",
+  "intent": "payment_issue",
+  "probability": 0.9994757898118428
+ },
+ {
+  "text": "wanna nusubscribe from the company newsletter",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999997950099907
+ },
+ {
+  "text": "I want assistance to take a quick look at bill #85632",
+  "intent": "check_invoice",
+  "probability": 0.9999999999998082
+ },
+ {
+  "text": "I want assistance downloading bill #37777",
+  "intent": "get_invoice",
+  "probability": 0.9957695847149972
+ },
+ {
+  "text": "help to notify of an error with signup",
+  "intent": "registration_problems",
+  "probability": 0.9996165318807825
+ },
+ {
+  "text": "waht assistance changing the address",
+  "intent": "change_shipping_address",
+  "probability": 0.9986893673208748
+ },
+ {
+  "text": "cancelling gold account",
+  "intent": "delete_account",
+  "probability": 0.9850955867803853
+ },
+ {
+  "text": "problem with adding some articles to order {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.9984991919187164
+ },
+ {
+  "text": "trouble submitting the edlivery address",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9970718205894599
+ },
+ {
+  "text": "help me checking the damn bills from {{Person Name}}",
+  "intent": "check_invoice",
+  "probability": 0.9969866827929402
+ },
+ {
+  "text": "I need to see in what cases can I request to be refunded",
+  "intent": "check_refund_policy",
+  "probability": 0.9999999999994316
+ },
+ {
+  "text": "assistance informing of a signup problem",
+  "intent": "registration_problems",
+  "probability": 0.9995310185713695
+ },
+ {
+  "text": "help buying some of your product",
+  "intent": "place_order",
+  "probability": 0.9999992620509689
+ },
+ {
+  "text": "i call to file a reclamation against ur company",
+  "intent": "complaint",
+  "probability": 0.9999999999509086
+ },
+ {
+  "text": "what do I need to do to check the fucking shipment methods?",
+  "intent": "delivery_options",
+  "probability": 0.9998770237073887
+ },
+ {
+  "text": "i want heop to recover my pass",
+  "intent": "recover_password",
+  "probability": 0.9999878829891938
+ },
+ {
+  "text": "modifying info on standard account",
+  "intent": "edit_account",
+  "probability": 0.9999999991297592
+ },
+ {
+  "text": "edit info on premium accunt",
+  "intent": "edit_account",
+  "probability": 0.9999999999935731
+ },
+ {
+  "text": "cancel purchase732201349959",
+  "intent": "cancel_order",
+  "probability": 0.6534178054989689
+ },
+ {
+  "text": "I need information about correcting purchase {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.9908387650858155
+ },
+ {
+  "text": "could you help me editing the fucking data on my profile?",
+  "intent": "edit_account",
+  "probability": 0.9999999834157479
+ },
+ {
+  "text": "I don't know how I can see the damn invoices from {{Person Name}}",
+  "intent": "check_invoice",
+  "probability": 0.9976812393324368
+ },
+ {
+  "text": "I need to speak to customer assistance, how can I do it?",
+  "intent": "contact_customer_service",
+  "probability": 0.9993564730882426
+ },
+ {
+  "text": "I have  to see the early termination fee",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9999999997957865
+ },
+ {
+  "text": "could you help me listing your accepted payment methods?",
+  "intent": "check_payment_methods",
+  "probability": 0.9999999999995168
+ },
+ {
+  "text": "uhave a method to leave an opinion about ur services",
+  "intent": "review",
+  "probability": 1.0
+ },
+ {
+  "text": "what do I need to do to find my bill #37777?",
+  "intent": "check_invoice",
+  "probability": 0.5336857466494286
+ },
+ {
+  "text": "can you help me receive goddamn compensations of money?",
+  "intent": "get_refund",
+  "probability": 0.9999999354543995
+ },
+ {
+  "text": "I need assistance to speak to na assistant",
+  "intent": "contact_human_agent",
+  "probability": 0.9999914250535953
+ },
+ {
+  "text": "I want help to cancel purchase {{Order Number}}",
+  "intent": "cancel_order",
+  "probability": 0.999326918960385
+ },
+ {
+  "text": "I have to see how soon can I expect the delivery, help me",
+  "intent": "delivery_period",
+  "probability": 0.9999988993879841
+ },
+ {
+  "text": "can you help me retrieving my user password?",
+  "intent": "recover_password",
+  "probability": 0.9999999019284592
+ },
+ {
+  "text": "i have got to see my invoice #12588 how can i do it",
+  "intent": "check_invoice",
+  "probability": 0.996508093460626
+ },
+ {
+  "text": "I want to enter a new delivery address, how do I do it?",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999997017241303
+ },
+ {
+  "text": "i want help purchasing several products",
+  "intent": "place_order",
+  "probability": 0.9988883747206676
+ },
+ {
+  "text": "can you help me ask for a rebate of money?",
+  "intent": "get_refund",
+  "probability": 0.9999933972589533
+ },
+ {
+  "text": "need to edit the info included on my user profile help me",
+  "intent": "edit_account",
+  "probability": 0.999999999974726
+ },
+ {
+  "text": "check purchase {{Order Number}} goddamn status",
+  "intent": "track_order",
+  "probability": 0.9999992970705681
+ },
+ {
+  "text": "I want to correct my delivery address, how do I do it?",
+  "intent": "change_shipping_address",
+  "probability": 0.9989838972414978
+ },
+ {
+  "text": "I need assistance to check when will my product arrive",
+  "intent": "delivery_period",
+  "probability": 0.9999999998483489
+ },
+ {
+  "text": "I want assistance to add a product to order {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.9994825834864791
+ },
+ {
+  "text": "I don't know how to see when my delivery is going to arrive",
+  "intent": "delivery_period",
+  "probability": 0.9999999999989271
+ },
+ {
+  "text": "how do I see how long it takes for the item to arrive?",
+  "intent": "delivery_period",
+  "probability": 0.9999999999998579
+ },
+ {
+  "text": "I do not know what to do to download the bill #85632",
+  "intent": "get_invoice",
+  "probability": 0.9999928326658669
+ },
+ {
+  "text": "I don't know how to cancel the {{Account Type}} account",
+  "intent": "delete_account",
+  "probability": 0.9979589240189506
+ },
+ {
+  "text": "wanna see in which cases can i ask for a reimbursement",
+  "intent": "check_refund_policy",
+  "probability": 1.0
+ },
+ {
+  "text": "assistance to change to the goddamn {{Account Type}} account",
+  "intent": "switch_account",
+  "probability": 0.998848143009993
+ },
+ {
+  "text": "I have got to report issues with signup, help me",
+  "intent": "registration_problems",
+  "probability": 0.9994752721011725
+ },
+ {
+  "text": "i watn help to set my delivery address up",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999998482363397
+ },
+ {
+  "text": "can ya help me updating the details included on my account",
+  "intent": "edit_account",
+  "probability": 0.9999999999901164
+ },
+ {
+  "text": "tell me about a delivery address change",
+  "intent": "change_shipping_address",
+  "probability": 0.9999999951192713
+ },
+ {
+  "text": "I cannot speak to a perso",
+  "intent": "contact_human_agent",
+  "probability": 0.9969293658065016
+ },
+ {
+  "text": "i have got to report an issue with sign-up",
+  "intent": "registration_problems",
+  "probability": 0.9999999471392457
+ },
+ {
+  "text": "can you help me to talk to somebody?",
+  "intent": "contact_human_agent",
+  "probability": 0.9997429425228244
+ },
+ {
+  "text": "I want to update my shipping address, how to do it?",
+  "intent": "change_shipping_address",
+  "probability": 0.9995375021308999
+ },
+ {
+  "text": "i nded assistance to talk to a live agent",
+  "intent": "contact_human_agent",
+  "probability": 0.9999999133508448
+ },
+ {
+  "text": "i dont know what to do to reset my account key",
+  "intent": "recover_password",
+  "probability": 0.9999910051465576
+ },
+ {
+  "text": "I have got to download my invoices from {{Person Name}}",
+  "intent": "get_invoice",
+  "probability": 0.9997678165837178
+ },
+ {
+  "text": "assistance checking what payment methods are accepted",
+  "intent": "check_payment_methods",
+  "probability": 0.9999997736262046
+ },
+ {
+  "text": "seeing order {{Order Number}} status",
+  "intent": "track_order",
+  "probability": 0.9999964927413145
+ },
+ {
+  "text": "I try to submit some feedback for your company",
+  "intent": "review",
+  "probability": 0.9999999999883897
+ },
+ {
+  "text": "help me canceling my newsletter subscription",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999999639368375
+ },
+ {
+  "text": "i have got to call bloody customer assistance could uhelp me",
+  "intent": "contact_customer_service",
+  "probability": 0.9906437647307232
+ },
+ {
+  "text": "want help to send feedback about a product",
+  "intent": "review",
+  "probability": 0.9999999915993278
+ },
+ {
+  "text": "I need information about opening pro accounts",
+  "intent": "create_account",
+  "probability": 0.999992359168234
+ },
+ {
+  "text": "can I talk with a live agent?",
+  "intent": "contact_human_agent",
+  "probability": 0.9999998773595249
+ },
+ {
+  "text": "receiving rebate",
+  "intent": "get_refund",
+  "probability": 0.9950167178916857
+ },
+ {
+  "text": "where can i modify the shipping address",
+  "intent": "change_shipping_address",
+  "probability": 0.999214688140724
+ },
+ {
+  "text": "open another premium account for mum",
+  "intent": "create_account",
+  "probability": 0.999999998269459
+ },
+ {
+  "text": "need to swap several items of purchase {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.999999911969493
+ },
+ {
+  "text": "check at what time I can contact customer service",
+  "intent": "contact_customer_service",
+  "probability": 0.9999999999999964
+ },
+ {
+  "text": "I have to see how long it takes for my product to arrive",
+  "intent": "delivery_period",
+  "probability": 0.9999999999985789
+ },
+ {
+  "text": "I have to speak to customer support, how can I do it?",
+  "intent": "contact_customer_service",
+  "probability": 0.999999784344583
+ },
+ {
+  "text": "i need assistance to track the restitution",
+  "intent": "track_refund",
+  "probability": 0.9975715353738022
+ },
+ {
+  "text": "wanna use the {{Account Type}} account i need help",
+  "intent": "switch_account",
+  "probability": 0.9957617574722883
+ },
+ {
+  "text": "I have issues trying to change the damn address",
+  "intent": "change_shipping_address",
+  "probability": 0.9999711799056801
+ },
+ {
+  "text": "there is an issue entering the secondary shipping address",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999991725587462
+ },
+ {
+  "text": "I do not know what I have to do to find my bill #37777",
+  "intent": "get_invoice",
+  "probability": 0.8160394394298516
+ },
+ {
+  "text": "I don't know what to do to notify of an sisue with sign-up",
+  "intent": "registration_problems",
+  "probability": 0.9999994687019002
+ },
+ {
+  "text": "want help to write an opinion about a product",
+  "intent": "review",
+  "probability": 0.9999999777763906
+ },
+ {
+  "text": "i dont know what i need to do to download the invoice #00108",
+  "intent": "get_invoice",
+  "probability": 0.9999838784895818
+ },
+ {
+  "text": "need assistance with opening my {{Account Type}} account",
+  "intent": "create_account",
+  "probability": 0.9990318914236126
+ },
+ {
+  "text": "where do I see what bloody payment methods are available?",
+  "intent": "check_payment_methods",
+  "probability": 0.9997977885770685
+ },
+ {
+  "text": "can I talk with customer support?",
+  "intent": "contact_customer_service",
+  "probability": 0.9999998301861306
+ },
+ {
+  "text": "i cannot change order {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.9974524386840693
+ },
+ {
+  "text": "I paid {{Refund Amount}} dollars for an article, I try to obtain a rebate",
+  "intent": "get_refund",
+  "probability": 0.9999999948925336
+ },
+ {
+  "text": "I need help to see in which situations can I request refunds",
+  "intent": "check_refund_policy",
+  "probability": 0.9999999999999929
+ },
+ {
+  "text": "where do i see if there is anything new on my compensation",
+  "intent": "track_refund",
+  "probability": 1.0
+ },
+ {
+  "text": "can ushow me the withdrawal penalties",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9999993632870992
+ },
+ {
+  "text": "i try to inform of issues with payment",
+  "intent": "payment_issue",
+  "probability": 0.9998626632482647
+ },
+ {
+  "text": "I try to report a sign-up problem",
+  "intent": "registration_problems",
+  "probability": 0.9999994869647929
+ },
+ {
+  "text": "i lost bill #00108 can usend it to me",
+  "intent": "get_invoice",
+  "probability": 0.954899775753225
+ },
+ {
+  "text": "want help to see at what time i can call customer support",
+  "intent": "contact_customer_service",
+  "probability": 1.0
+ },
+ {
+  "text": "i awnt help restoring my pass",
+  "intent": "recover_password",
+  "probability": 0.9998722810221093
+ },
+ {
+  "text": "how to see order {{Order Number}} current status?",
+  "intent": "track_order",
+  "probability": 0.9999999992363193
+ },
+ {
+  "text": "where do I see the status of the compensation ?",
+  "intent": "track_refund",
+  "probability": 0.9957988443868637
+ },
+ {
+  "text": "what do I have to do to file a claim?",
+  "intent": "complaint",
+  "probability": 0.9999684386560693
+ },
+ {
+  "text": "I need to update my address",
+  "intent": "change_shipping_address",
+  "probability": 0.9995877892958733
+ },
+ {
+  "text": "can you help me unsubscribing to the company newsletter?",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999999939435256
+ },
+ {
+  "text": "I'm calling to write a comment about ur services",
+  "intent": "review",
+  "probability": 0.9999999999712017
+ },
+ {
+  "text": "there are problems trying to edit the delivery address",
+  "intent": "change_shipping_address",
+  "probability": 0.9999449273166424
+ },
+ {
+  "text": "need to receive a reimbursement of my money",
+  "intent": "get_refund",
+  "probability": 0.9999998345836362
+ },
+ {
+  "text": "check delivery options",
+  "intent": "delivery_options",
+  "probability": 0.9995837317798043
+ },
+ {
+  "text": "can you help me see what methods for delivery I have?",
+  "intent": "delivery_options",
+  "probability": 0.9999998443256907
+ },
+ {
+  "text": "I need assistance to check when will my article arrive",
+  "intent": "delivery_period",
+  "probability": 0.9999999997675815
+ },
+ {
+  "text": "where to look for the damn bills from {{Person Name}}",
+  "intent": "check_invoice",
+  "probability": 0.9999997791859516
+ },
+ {
+  "text": "i need assistance deleting a {{Account Category}} account",
+  "intent": "delete_account",
+  "probability": 0.9889707378991834
+ },
+ {
+  "text": "help correcting the address",
+  "intent": "change_shipping_address",
+  "probability": 0.9986727596869804
+ },
+ {
+  "text": "how long till i get my damn reimbursement",
+  "intent": "get_refund",
+  "probability": 0.9997746681921686
+ },
+ {
+  "text": "I have to request reimbursements of my money",
+  "intent": "get_refund",
+  "probability": 0.9996386184760112
+ },
+ {
+  "text": "i need help changing an iten of purchase {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.99999546302773
+ },
+ {
+  "text": "help to cancel the subscription to your newsletter",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999999999870397
+ },
+ {
+  "text": "I want to sign up to the company newsletter",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999999980889704
+ },
+ {
+  "text": "could you help me to report an error with online payment?",
+  "intent": "payment_issue",
+  "probability": 0.9999978421022723
+ },
+ {
+  "text": "I am trying to check the accepted payment modalities",
+  "intent": "check_payment_methods",
+  "probability": 0.9999999998191171
+ },
+ {
+  "text": "where can I list your accepted payment optiions?",
+  "intent": "check_payment_methods",
+  "probability": 0.9999999996572946
+ },
+ {
+  "text": "is there a section to send an opinion for a service",
+  "intent": "review",
+  "probability": 0.9999999999994671
+ },
+ {
+  "text": "i do not know what to do to earn an item",
+  "intent": "place_order",
+  "probability": 0.9999708411975958
+ },
+ {
+  "text": "where to see whne will my product arrive",
+  "intent": "delivery_period",
+  "probability": 0.9999999993232791
+ },
+ {
+  "text": "i have to see the shipment options can i get some help",
+  "intent": "delivery_options",
+  "probability": 0.9999051793723691
+ },
+ {
+  "text": "creating new platinum account",
+  "intent": "create_account",
+  "probability": 0.9999818387551476
+ },
+ {
+  "text": "I need to see your refund policy",
+  "intent": "check_refund_policy",
+  "probability": 0.9999984461649867
+ },
+ {
+  "text": "I wan assistance purchasing several of your article",
+  "intent": "place_order",
+  "probability": 0.9999999404786681
+ },
+ {
+  "text": "I have got to use the {{Account Type}} profile",
+  "intent": "switch_account",
+  "probability": 0.9999034815968953
+ },
+ {
+  "text": "updating pro accojnt",
+  "intent": "edit_account",
+  "probability": 0.9995626561776372
+ },
+ {
+  "text": "how to make a bloody customer claim against your company?",
+  "intent": "complaint",
+  "probability": 0.9999999999999787
+ },
+ {
+  "text": "help me file a customer complaint",
+  "intent": "complaint",
+  "probability": 0.999999663646818
+ },
+ {
+  "text": "I call to download my bill from {{Person Name}}",
+  "intent": "get_invoice",
+  "probability": 0.9999963128421866
+ },
+ {
+  "text": "there is a trouble trying to edit the address",
+  "intent": "change_shipping_address",
+  "probability": 0.9999475507524864
+ },
+ {
+  "text": "need help seeing in what cases can i ask for reimbursements",
+  "intent": "check_refund_policy",
+  "probability": 0.999999999994607
+ },
+ {
+  "text": "i cant see the status of order {{Order Number}}",
+  "intent": "track_order",
+  "probability": 0.9999999990637676
+ },
+ {
+  "text": "want help giving a quick look at my invoice from {{Person Name}}",
+  "intent": "check_invoice",
+  "probability": 0.9999999999996732
+ },
+ {
+  "text": "help deleting some products from purchase {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.999999736969257
+ },
+ {
+  "text": "I want help removing something from purchase {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.9999977016727165
+ },
+ {
+  "text": "what are the cancelation fees?",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9749476696725236
+ },
+ {
+  "text": "contactingassistant",
+  "intent": "complaint",
+  "probability": 0.040592652729855884
+ },
+ {
+  "text": "I am trying to check how soon can I expect the damn shipment",
+  "intent": "delivery_period",
+  "probability": 0.9999997949020379
+ },
+ {
+  "text": "what do i have to do to earn a few of ur product",
+  "intent": "place_order",
+  "probability": 0.999999999955115
+ },
+ {
+  "text": "modify details on platinum account",
+  "intent": "edit_account",
+  "probability": 0.999999999641819
+ },
+ {
+  "text": "I need assistance notifying of troubles with online payments",
+  "intent": "payment_issue",
+  "probability": 0.9999999923640033
+ },
+ {
+  "text": "want help to get a reimbursement of money",
+  "intent": "get_refund",
+  "probability": 0.9999835016328107
+ },
+ {
+  "text": "I want assistance closing the freemium account",
+  "intent": "delete_account",
+  "probability": 0.9793723914021407
+ },
+ {
+  "text": "I am trying to set up a different shipping address",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999999923328531
+ },
+ {
+  "text": "I want to make a customer claim against your business",
+  "intent": "complaint",
+  "probability": 1.0
+ },
+ {
+  "text": "i need help to add a product to order {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.999850581307067
+ },
+ {
+  "text": "I want to get bill #37777",
+  "intent": "get_invoice",
+  "probability": 0.974580560365508
+ },
+ {
+  "text": "help me cancelling purchase {{Order Number}}",
+  "intent": "cancel_order",
+  "probability": 0.9975392409015044
+ },
+ {
+  "text": "shipnents to {{Delivery Country}}",
+  "intent": "delivery_options",
+  "probability": 0.9944073183573454
+ },
+ {
+  "text": "I try to see in which cases can I request to be refunded",
+  "intent": "check_refund_policy",
+  "probability": 1.0
+ },
+ {
+  "text": "help me asking for compensations",
+  "intent": "get_refund",
+  "probability": 0.9999262436226602
+ },
+ {
+  "text": "help me to talk to customer suport",
+  "intent": "contact_customer_service",
+  "probability": 0.9998946330144411
+ },
+ {
+  "text": "I'm trying to speak to a person",
+  "intent": "contact_human_agent",
+  "probability": 0.9994265674160576
+ },
+ {
+  "text": "I have to submit my new shipping address",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999993341620673
+ },
+ {
+  "text": "I do notg know how I can inform of a problem with signup",
+  "intent": "registration_problems",
+  "probability": 0.9998144074787522
+ },
+ {
+  "text": "i have to get the bill #85632 will huelp me",
+  "intent": "get_invoice",
+  "probability": 0.9970825165002772
+ },
+ {
+  "text": "I want to track purchase {{Order Number}}, how could I do it?",
+  "intent": "track_order",
+  "probability": 0.9772523995365827
+ },
+ {
+  "text": "I have to file a customer reclamation",
+  "intent": "complaint",
+  "probability": 0.9999991105120086
+ },
+ {
+  "text": "I want help to give a quick look at the invoice #85632",
+  "intent": "check_invoice",
+  "probability": 0.9999999999997371
+ },
+ {
+  "text": "I have got to know if there are any news on my compensation",
+  "intent": "track_refund",
+  "probability": 1.0
+ },
+ {
+  "text": "makie complaint",
+  "intent": "complaint",
+  "probability": 0.9905399386179717
+ },
+ {
+  "text": "I am waiting for a reimbursement of {{Refund Amount}} dollras",
+  "intent": "track_refund",
+  "probability": 0.999702591853483
+ },
+ {
+  "text": "can uhelp me download the invoice from {{Person Name}}",
+  "intent": "get_invoice",
+  "probability": 0.9997374934485641
+ },
+ {
+  "text": "I want to send some feedback, I need assistance",
+  "intent": "review",
+  "probability": 0.999998703277703
+ },
+ {
+  "text": "i want help leaving feedback about a service",
+  "intent": "review",
+  "probability": 0.9999999988702797
+ },
+ {
+  "text": "what is ur customer assistance phone number",
+  "intent": "contact_customer_service",
+  "probability": 0.9999850737177588
+ },
+ {
+  "text": "I want help to talk with customer support",
+  "intent": "contact_customer_service",
+  "probability": 0.9999990031083992
+ },
+ {
+  "text": "I want help to check your bloody available payment methods",
+  "intent": "check_payment_methods",
+  "probability": 0.999999977017531
+ },
+ {
+  "text": "create new {{Account Category}} account for daughter",
+  "intent": "create_account",
+  "probability": 0.9999999999939213
+ },
+ {
+  "text": "could you help me to change to the goddamn platinum account?",
+  "intent": "switch_account",
+  "probability": 0.9990027725379369
+ },
+ {
+  "text": "using {{Account Type}} account",
+  "intent": "switch_account",
+  "probability": 0.9937289155945674
+ },
+ {
+  "text": "can ya help me to see ur allowed payment methods",
+  "intent": "check_payment_methods",
+  "probability": 0.9999999998319566
+ },
+ {
+  "text": "need assistance to earn an item",
+  "intent": "place_order",
+  "probability": 0.9998310434216425
+ },
+ {
+  "text": "how to unsubscribe from ur company newsletter",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999999998538556
+ },
+ {
+  "text": "I want assistance checking how soon can I expect the product",
+  "intent": "delivery_period",
+  "probability": 0.999999990571844
+ },
+ {
+  "text": "how do I use the freemium profile?",
+  "intent": "switch_account",
+  "probability": 0.9997370907391018
+ },
+ {
+  "text": "I want help seeing your available payment options",
+  "intent": "check_payment_methods",
+  "probability": 0.9999999796877967
+ },
+ {
+  "text": "there is a trouble setting a secondary shipping address up",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999999999203126
+ },
+ {
+  "text": "deleting premium account",
+  "intent": "delete_account",
+  "probability": 0.9825183409998157
+ },
+ {
+  "text": "wanna know more about opening a {{Account Category}} account",
+  "intent": "create_account",
+  "probability": 0.9999987800251499
+ },
+ {
+  "text": "can you show me at what time I can reach customer service?",
+  "intent": "contact_customer_service",
+  "probability": 1.0
+ },
+ {
+  "text": "I don't know what I have to do to contact a person",
+  "intent": "contact_human_agent",
+  "probability": 0.996532322984018
+ },
+ {
+  "text": "assistance to file a claim",
+  "intent": "complaint",
+  "probability": 0.9999950110075203
+ },
+ {
+  "text": "I need help taking a quick look at my bill #37777",
+  "intent": "check_invoice",
+  "probability": 0.9999999999991047
+ },
+ {
+  "text": "can you help me to check what methods for delivery I have?",
+  "intent": "delivery_options",
+  "probability": 0.999999832970438
+ },
+ {
+  "text": "what do I have to do to leave a review for a product?",
+  "intent": "review",
+  "probability": 0.9999999240502675
+ },
+ {
+  "text": "assistance seeing in what casew can i ask to be refunded",
+  "intent": "check_refund_policy",
+  "probability": 0.9999999997060556
+ },
+ {
+  "text": "I need to inform of an error with registrations",
+  "intent": "registration_problems",
+  "probability": 0.9986170424729243
+ },
+ {
+  "text": "i do not know what to do to look for thebill #00108",
+  "intent": "check_invoice",
+  "probability": 0.9999784557584336
+ },
+ {
+  "text": "I hav a question about a password recovery",
+  "intent": "recover_password",
+  "probability": 0.9999579769129131
+ },
+ {
+  "text": "i have to recover my avcount pin code",
+  "intent": "recover_password",
+  "probability": 0.9999999955441368
+ },
+ {
+  "text": "I am trying to change my delivery address",
+  "intent": "change_shipping_address",
+  "probability": 0.9999774519400586
+ },
+ {
+  "text": "i want supports changing my address",
+  "intent": "change_shipping_address",
+  "probability": 0.9999976550198891
+ },
+ {
+  "text": "I have to check what shipping options I have, I need help",
+  "intent": "delivery_options",
+  "probability": 0.9999586958663584
+ },
+ {
+  "text": "i dont know what i have to do to remove my {{Account Type}} account",
+  "intent": "delete_account",
+  "probability": 0.9999476856713594
+ },
+ {
+  "text": "I need assistance deleting a {{Account Category}} account",
+  "intent": "delete_account",
+  "probability": 0.9889707378991834
+ },
+ {
+  "text": "I have got to locate bill #85632, how do I do it?",
+  "intent": "check_invoice",
+  "probability": 0.993405601211598
+ },
+ {
+  "text": "need help to check what horus I can contact customer service",
+  "intent": "contact_customer_service",
+  "probability": 0.9999999987050074
+ },
+ {
+  "text": "how to see the status of order {{Order Number}}",
+  "intent": "track_order",
+  "probability": 0.9999999994077804
+ },
+ {
+  "text": "what is order {{Order Number}} status",
+  "intent": "track_order",
+  "probability": 0.9995330475675956
+ },
+ {
+  "text": "help me solve payment problems",
+  "intent": "payment_issue",
+  "probability": 0.9999938423030074
+ },
+ {
+  "text": "i do not know what to do to modify the user info",
+  "intent": "edit_account",
+  "probability": 0.9988508471760704
+ },
+ {
+  "text": "I need to talk to an operator, could I get some help?",
+  "intent": "contact_human_agent",
+  "probability": 0.9992410461366573
+ },
+ {
+  "text": "can uhelp me informing of problems with sign-up",
+  "intent": "registration_problems",
+  "probability": 0.9999997035642365
+ },
+ {
+  "text": "I need information about cancel the newsletter subscription",
+  "intent": "newsletter_subscription",
+  "probability": 0.999999766182486
+ },
+ {
+  "text": "i do not know how i can download my invoice #00108",
+  "intent": "get_invoice",
+  "probability": 0.9999325671225893
+ },
+ {
+  "text": "I have got to check the withdrawal charges, help me",
+  "intent": "check_cancellation_fee",
+  "probability": 0.99999850774091
+ },
+ {
+  "text": "do you have a way to leave a review for your services?",
+  "intent": "review",
+  "probability": 0.9999999999994742
+ },
+ {
+  "text": "I'm trying to file a consumer reclamation against ur company",
+  "intent": "complaint",
+  "probability": 0.9999999999999574
+ },
+ {
+  "text": "cancelling purchase {{Order Number}}",
+  "intent": "cancel_order",
+  "probability": 0.998278420775477
+ },
+ {
+  "text": "need assistance solving an issue with online paymenst",
+  "intent": "payment_issue",
+  "probability": 0.9999920627470775
+ },
+ {
+  "text": "I want help to set a delivery address up",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999998767379918
+ },
+ {
+  "text": "I need help entering the shipping address",
+  "intent": "set_up_shipping_address",
+  "probability": 0.998234656286628
+ },
+ {
+  "text": "get bill fromDavid Miller",
+  "intent": "get_invoice",
+  "probability": 0.9734752936954685
+ },
+ {
+  "text": "i have got to write a review about ur company how do i do it",
+  "intent": "review",
+  "probability": 0.9999997165129717
+ },
+ {
+  "text": "is there a way to send a review for ur services",
+  "intent": "review",
+  "probability": 1.0
+ },
+ {
+  "text": "another gold account for father",
+  "intent": "create_account",
+  "probability": 0.9999985082120169
+ },
+ {
+  "text": "I need to submit another delivery address , how to do it?",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999984647563939
+ },
+ {
+  "text": "would it be possible to get a refund?",
+  "intent": "get_refund",
+  "probability": 0.6767981719308973
+ },
+ {
+  "text": "I want assistance getting the bill from {{Person Name}}",
+  "intent": "get_invoice",
+  "probability": 0.9950888674047447
+ },
+ {
+  "text": "how can i contact a live agent",
+  "intent": "contact_human_agent",
+  "probability": 0.9999993102144663
+ },
+ {
+  "text": "can you help me to see the early exit fees?",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9999999997142268
+ },
+ {
+  "text": "can ushow me the early exit charge",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9999999998017408
+ },
+ {
+  "text": "I have got to submit a shipping address, help me",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9997350390551063
+ },
+ {
+  "text": "i want assistance to notify of an error with signup",
+  "intent": "registration_problems",
+  "probability": 0.9995058207460684
+ },
+ {
+  "text": "assistance with hcanging order {{Order Number}}",
+  "intent": "cancel_order",
+  "probability": 0.8472528601754303
+ },
+ {
+  "text": "I don't know what to do to speak with cusstomer service",
+  "intent": "contact_customer_service",
+  "probability": 0.9423034759637111
+ },
+ {
+  "text": "wanna see bill #85632",
+  "intent": "check_invoice",
+  "probability": 0.9995377103658801
+ },
+ {
+  "text": "want assistance to take a quick look at the invoice #85632",
+  "intent": "check_invoice",
+  "probability": 0.9999999999997158
+ },
+ {
+  "text": "how to write an review?",
+  "intent": "review",
+  "probability": 0.9999894094598366
+ },
+ {
+  "text": "how can i check how long it takes for the delivery to arrive",
+  "intent": "delivery_period",
+  "probability": 0.9999999999486775
+ },
+ {
+  "text": "I can't swap some items of purchase {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.9999984569566148
+ },
+ {
+  "text": "assistance seeing how long reimbursements usually take",
+  "intent": "check_refund_policy",
+  "probability": 0.9998705856187597
+ },
+ {
+  "text": "I'm trying ot earn several articles",
+  "intent": "place_order",
+  "probability": 0.9998828413075389
+ },
+ {
+  "text": "help me seeing the payment modalities",
+  "intent": "check_payment_methods",
+  "probability": 0.9999997222889613
+ },
+ {
+  "text": "how do i inform of issues with a signup",
+  "intent": "registration_problems",
+  "probability": 0.9997580961144761
+ },
+ {
+  "text": "how to cancel order {{Order Number}}",
+  "intent": "cancel_order",
+  "probability": 0.998687485830823
+ },
+ {
+  "text": "earning product",
+  "intent": "place_order",
+  "probability": 0.9935905396777501
+ },
+ {
+  "text": "I can't enter my fucking delivery address",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9986859394946208
+ },
+ {
+  "text": "i dont know what ineed to do to download invoice #12588",
+  "intent": "get_invoice",
+  "probability": 0.9999802543434022
+ },
+ {
+  "text": "want assistance opening a standard account",
+  "intent": "create_account",
+  "probability": 0.9988809108647619
+ },
+ {
+  "text": "want assistance to see the payment modalities",
+  "intent": "check_payment_methods",
+  "probability": 0.9999997827878908
+ },
+ {
+  "text": "what do I need to do to remove my {{Account Type}} account?",
+  "intent": "delete_account",
+  "probability": 0.9999072652790241
+ },
+ {
+  "text": "is it possible to check how soon can I expect the package?",
+  "intent": "delivery_period",
+  "probability": 0.9999999982189323
+ },
+ {
+  "text": "I want help to get my bill from {{Person Name}}",
+  "intent": "get_invoice",
+  "probability": 0.9622327629710252
+ },
+ {
+  "text": "i need supports trying to modify my address",
+  "intent": "change_shipping_address",
+  "probability": 0.999999908477627
+ },
+ {
+  "text": "where could I receive the fucking company newsletter?",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999999934450159
+ },
+ {
+  "text": "I am experiencing problems with my online registration",
+  "intent": "registration_problems",
+  "probability": 0.999983747712514
+ },
+ {
+  "text": "want help to check what hours i can reach customer service",
+  "intent": "contact_customer_service",
+  "probability": 0.9999999999989058
+ },
+ {
+  "text": "what is my rebate status?",
+  "intent": "track_refund",
+  "probability": 0.9995821195157747
+ },
+ {
+  "text": "how can i file a consumre claim against ur organization",
+  "intent": "complaint",
+  "probability": 0.9999999999998614
+ },
+ {
+  "text": "check in which situations can I request my money back",
+  "intent": "check_refund_policy",
+  "probability": 0.9999999999999432
+ },
+ {
+  "text": "what do i have to do to give a quick look at my bill #00108",
+  "intent": "check_invoice",
+  "probability": 0.9999999999965894
+ },
+ {
+  "text": "help to make a customer complaint",
+  "intent": "complaint",
+  "probability": 0.9999995900634128
+ },
+ {
+  "text": "changing details on {{Account Type}} account",
+  "intent": "edit_account",
+  "probability": 0.9999998829166896
+ },
+ {
+  "text": "I need help seeing your refund policy",
+  "intent": "check_refund_policy",
+  "probability": 0.9999987765828907
+ },
+ {
+  "text": "what do I have to do to speak with a damn operator?",
+  "intent": "contact_human_agent",
+  "probability": 0.999958404725476
+ },
+ {
+  "text": "checking invoices from August",
+  "intent": "check_invoice",
+  "probability": 0.9961432860212294
+ },
+ {
+  "text": "I need help retrieving the key of my user profile",
+  "intent": "recover_password",
+  "probability": 0.999999998716504
+ },
+ {
+  "text": "i want assistance to see what shipment methods i can choose",
+  "intent": "delivery_options",
+  "probability": 0.999999448766796
+ },
+ {
+  "text": "I don't know what I need to do to get invoice #85632",
+  "intent": "get_invoice",
+  "probability": 0.999219605476839
+ },
+ {
+  "text": "i want help retrieving the access key of my account",
+  "intent": "recover_password",
+  "probability": 0.9999999995294928
+ },
+ {
+  "text": "open platinum account for wife",
+  "intent": "create_account",
+  "probability": 0.9999999964388806
+ },
+ {
+  "text": "problems wiuth changing order {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.946181912007476
+ },
+ {
+  "text": "I do not know what I need to do to see my rebate status",
+  "intent": "track_refund",
+  "probability": 0.9996648475917531
+ },
+ {
+  "text": "whhere to see the allowed payment modalities",
+  "intent": "check_payment_methods",
+  "probability": 0.9999999997420232
+ },
+ {
+  "text": "I need to lodge a damn consumer claim, ehlp me",
+  "intent": "complaint",
+  "probability": 0.9999999961673041
+ },
+ {
+  "text": "I would like to create a pro account, how do I do it?",
+  "intent": "create_account",
+  "probability": 0.9947324417696269
+ },
+ {
+  "text": "how could I see the cancellation fee?",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9999991157251922
+ },
+ {
+  "text": "I need assistance to report an error with registrations",
+  "intent": "registration_problems",
+  "probability": 0.9974217297258865
+ },
+ {
+  "text": "is it possible to check how soon can i expect the item",
+  "intent": "delivery_period",
+  "probability": 0.999999998387402
+ },
+ {
+  "text": "where to lodge a customre claim against ur organization",
+  "intent": "complaint",
+  "probability": 0.9999999999999218
+ },
+ {
+  "text": "I want to shop a product",
+  "intent": "place_order",
+  "probability": 0.9988078151523538
+ },
+ {
+  "text": "help me check what hours I can reach customer assistance",
+  "intent": "contact_customer_service",
+  "probability": 0.9999999998807567
+ },
+ {
+  "text": "I would like to earn several items",
+  "intent": "place_order",
+  "probability": 0.9998923614254216
+ },
+ {
+  "text": "need help to chat with a prson",
+  "intent": "contact_human_agent",
+  "probability": 0.9989076150170049
+ },
+ {
+  "text": "how do I see how soon can I expect the bloody delivery?",
+  "intent": "delivery_period",
+  "probability": 0.9999998017531252
+ },
+ {
+  "text": "is it plssible to order from {{Delivery Country}}?",
+  "intent": "delivery_options",
+  "probability": 0.9999918016909367
+ },
+ {
+  "text": "help me to lodge a claim against ur business",
+  "intent": "complaint",
+  "probability": 0.9999999999999396
+ },
+ {
+  "text": "I need to see your money back policy, can you hep me?",
+  "intent": "check_refund_policy",
+  "probability": 0.9999999952388521
+ },
+ {
+  "text": "how to unsubscribe from your newsletter?",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999999993520312
+ },
+ {
+  "text": "the shipping address changed could ya help me changing it",
+  "intent": "change_shipping_address",
+  "probability": 0.9999981727991023
+ },
+ {
+  "text": "I don't know what I need to do to check the early exit fee",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9999999999255422
+ },
+ {
+  "text": "how to use the gold profile?",
+  "intent": "switch_account",
+  "probability": 0.9998964193137424
+ },
+ {
+  "text": "need assistance creating a freemium account",
+  "intent": "create_account",
+  "probability": 0.9976934263695727
+ },
+ {
+  "text": "could you help me editing my fucking account?",
+  "intent": "edit_account",
+  "probability": 0.9851310138907203
+ },
+ {
+  "text": "change to premium acount",
+  "intent": "switch_account",
+  "probability": 0.9968405333341971
+ },
+ {
+  "text": "i have got to swap  an item of order {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.9999999321733123
+ },
+ {
+  "text": "I want assistance removing my goddamn platinum account",
+  "intent": "delete_account",
+  "probability": 0.9923869824912145
+ },
+ {
+  "text": "I have to close the {{Account Category}} account",
+  "intent": "delete_account",
+  "probability": 0.997716986832055
+ },
+ {
+  "text": "i have to cancel purchase {{Order Number}}",
+  "intent": "cancel_order",
+  "probability": 0.9992897829342845
+ },
+ {
+  "text": "how to change to the {{Account Type}} account",
+  "intent": "switch_account",
+  "probability": 0.9979493174003224
+ },
+ {
+  "text": "I don't know what I have to do to sign up to your newsletter",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999997247645164
+ },
+ {
+  "text": "I expect a fucking compensation of {{Currency Symbol}}{{Refund Amount}}",
+  "intent": "track_refund",
+  "probability": 0.9978737545003779
+ },
+ {
+  "text": "I have to list the available payment options",
+  "intent": "check_payment_methods",
+  "probability": 0.999999905287571
+ },
+ {
+  "text": "I'm calling to leave feedback for ur products",
+  "intent": "review",
+  "probability": 0.999999999999698
+ },
+ {
+  "text": "could you tell me more about creating a platinum account?",
+  "intent": "create_account",
+  "probability": 0.9999999200634196
+ },
+ {
+  "text": "how can I check the fucking bill from {{Person Name}}?",
+  "intent": "check_invoice",
+  "probability": 0.9998829276353971
+ },
+ {
+  "text": "i cant modify my delivery address",
+  "intent": "change_shipping_address",
+  "probability": 0.9951428654532766
+ },
+ {
+  "text": "I want assistance unsubscribing from the newsletter",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999988689398017
+ },
+ {
+  "text": "how to correct my delivery address",
+  "intent": "change_shipping_address",
+  "probability": 0.9988602429912903
+ },
+ {
+  "text": "tell me about unsubscribing from your newslewtter",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999999577480674
+ },
+ {
+  "text": "I am waiting for a rebate fo {{Refund Amount}} dollars",
+  "intent": "track_refund",
+  "probability": 0.9963194444894283
+ },
+ {
+  "text": "can oyu tell me about the shipping period?",
+  "intent": "delivery_period",
+  "probability": 0.8568248270405976
+ },
+ {
+  "text": "I don't know what I have to do to locate my invoice #00108",
+  "intent": "check_invoice",
+  "probability": 0.9653256846930018
+ },
+ {
+  "text": "need help to edit order {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.9969297953288735
+ },
+ {
+  "text": "tell me about cancelling the subscription to your newsletter",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999999999997797
+ },
+ {
+  "text": "can you help me to see the withdrawal fee?",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9999992495120128
+ },
+ {
+  "text": "help me to open a {{Account Category}} account for my daughter",
+  "intent": "create_account",
+  "probability": 0.9999999976196818
+ },
+ {
+  "text": "i want help to check how soon can i expect my order",
+  "intent": "delivery_period",
+  "probability": 0.9999999946055951
+ },
+ {
+  "text": "I have to make a claim against your organization",
+  "intent": "complaint",
+  "probability": 0.999999999993328
+ },
+ {
+  "text": "help to swap several items of order {{Order Number}}",
+  "intent": "change_order",
+  "probability": 0.9999999782576554
+ },
+ {
+  "text": "I do not know what to do to see the shipment methods",
+  "intent": "delivery_options",
+  "probability": 0.9996659586707645
+ },
+ {
+  "text": "i have to cancel the newsletter subscription how to do it",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999999581313199
+ },
+ {
+  "text": "i have to report issues with online payment",
+  "intent": "payment_issue",
+  "probability": 0.9999924661978526
+ },
+ {
+  "text": "help me see in what cases can I ask to be reimbursed",
+  "intent": "check_refund_policy",
+  "probability": 0.9999999999994742
+ },
+ {
+  "text": "check bill #37777",
+  "intent": "check_invoice",
+  "probability": 0.9990792576899319
+ },
+ {
+  "text": "I want assistance checking your reimbursement policy",
+  "intent": "check_refund_policy",
+  "probability": 0.9999925161620291
+ },
+ {
+  "text": "help me to earn some of your article",
+  "intent": "place_order",
+  "probability": 0.9999999632211185
+ },
+ {
+  "text": "I need assistance to unsubscribe from the company newsletter",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999999998388311
+ },
+ {
+  "text": "I lost invoice #00108, will you find it for me?",
+  "intent": "check_invoice",
+  "probability": 0.9995249664160372
+ },
+ {
+  "text": "I try to demand rebates",
+  "intent": "get_refund",
+  "probability": 0.9999662277369906
+ },
+ {
+  "text": "I want to acquire several of your product",
+  "intent": "place_order",
+  "probability": 0.9999999829111986
+ },
+ {
+  "text": "my card did not work, I want to report issues with payments",
+  "intent": "payment_issue",
+  "probability": 0.999999973877323
+ },
+ {
+  "text": "i want assistance asking for a restitution of my money",
+  "intent": "get_refund",
+  "probability": 0.9999997403588221
+ },
+ {
+  "text": "what do I havew to do to earn a few of your article?",
+  "intent": "place_order",
+  "probability": 0.9999999999845599
+ },
+ {
+  "text": "want help leaving some damn feedback fora product",
+  "intent": "review",
+  "probability": 0.9999967611565038
+ },
+ {
+  "text": "could you help me unsubscribe from the corporate newsletter?",
+  "intent": "newsletter_subscription",
+  "probability": 0.9999999998711786
+ },
+ {
+  "text": "where to make a customer claim?",
+  "intent": "complaint",
+  "probability": 0.9999997675463298
+ },
+ {
+  "text": "i have to earn several proucts help me",
+  "intent": "place_order",
+  "probability": 0.9980527990885805
+ },
+ {
+  "text": "where to receive rebates of money",
+  "intent": "get_refund",
+  "probability": 0.9999999819887081
+ },
+ {
+  "text": "where can I findinformation about my PIN code reset?",
+  "intent": "recover_password",
+  "probability": 0.9999999995236237
+ },
+ {
+  "text": "wanna oldge a claim against ur company will uhelp me",
+  "intent": "complaint",
+  "probability": 0.9999999515347623
+ },
+ {
+  "text": "I do not know how to check what shipping options I have",
+  "intent": "delivery_options",
+  "probability": 0.9998162385610361
+ },
+ {
+  "text": "I lost my password, I need help recovering it",
+  "intent": "recover_password",
+  "probability": 0.9999995069410986
+ },
+ {
+  "text": "assistance to file a customer claim",
+  "intent": "complaint",
+  "probability": 0.9999988039504698
+ },
+ {
+  "text": "how could I make a consumer claim against your company?",
+  "intent": "complaint",
+  "probability": 0.9999999999999822
+ },
+ {
+  "text": "need help to check ur accepted payment modalities",
+  "intent": "check_payment_methods",
+  "probability": 0.9999999999867697
+ },
+ {
+  "text": "changing details on pro account",
+  "intent": "edit_account",
+  "probability": 0.9999999312507791
+ },
+ {
+  "text": "wanna file a customer claim against ur company",
+  "intent": "complaint",
+  "probability": 0.9999999999999645
+ },
+ {
+  "text": "I have got to see in which cases can I ask for refunds",
+  "intent": "check_refund_policy",
+  "probability": 1.0
+ },
+ {
+  "text": "I have to see at what time I can reach customer assistance",
+  "intent": "contact_customer_service",
+  "probability": 0.9999999999980105
+ },
+ {
+  "text": "can utell me more about modifying my delivery address",
+  "intent": "change_shipping_address",
+  "probability": 0.9999999961320185
+ },
+ {
+  "text": "can ya help me see what hours i can reach customer service",
+  "intent": "contact_customer_service",
+  "probability": 0.9999999999995666
+ },
+ {
+  "text": "I am trying to see the early exit fees",
+  "intent": "check_cancellation_fee",
+  "probability": 0.9999999995836717
+ },
+ {
+  "text": "wanna make a customer claim against ur business",
+  "intent": "complaint",
+  "probability": 1.0
+ },
+ {
+  "text": "assistance to see how soon can I expect my shipment",
+  "intent": "delivery_period",
+  "probability": 0.9999999967941235
+ },
+ {
+  "text": "I want to see in which situations can I ask for refunds",
+  "intent": "check_refund_policy",
+  "probability": 0.9999999999999929
+ },
+ {
+  "text": "I never make use of my {{Account Category}} account, help canceling it",
+  "intent": "delete_account",
+  "probability": 0.9999999998326103
+ },
+ {
+  "text": "i wajt help modifying the shipping address",
+  "intent": "change_shipping_address",
+  "probability": 0.9982189364880784
+ },
+ {
+  "text": "need help to check in which cases can I request refunds",
+  "intent": "check_refund_policy",
+  "probability": 1.0
+ },
+ {
+  "text": "I try to see if there are any news on my reimbursement",
+  "intent": "track_refund",
+  "probability": 1.0
+ },
+ {
+  "text": "update details on platinum account",
+  "intent": "edit_account",
+  "probability": 0.9999999996155182
+ },
+ {
+  "text": "can you help me report a problem with online payment?",
+  "intent": "payment_issue",
+  "probability": 0.9999979423576302
+ },
+ {
+  "text": "how to change to the {{Account Category}} account?",
+  "intent": "switch_account",
+  "probability": 0.9977755464891561
+ },
+ {
+  "text": "can you help me to set up my secondary shipping address?",
+  "intent": "set_up_shipping_address",
+  "probability": 0.999999999849166
+ },
+ {
+  "text": "want help msking a fucking order",
+  "intent": "change_order",
+  "probability": 0.39787904977872546
+ },
+ {
+  "text": "I want help to acquire several  of your product",
+  "intent": "place_order",
+  "probability": 0.9999999823181761
+ },
+ {
+  "text": "error setting the shipping address up",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999996804251388
+ },
+ {
+  "text": "i dont know what i have to do to delete my {{Account Category}} account",
+  "intent": "delete_account",
+  "probability": 0.999946811784236
+ },
+ {
+  "text": "could you help me opening a gold account?",
+  "intent": "create_account",
+  "probability": 0.9981375268907281
+ },
+ {
+  "text": "I need help to speak to someond",
+  "intent": "contact_human_agent",
+  "probability": 0.9230824093002975
+ },
+ {
+  "text": "I don't know what to do to check your fucking refund policy",
+  "intent": "check_refund_policy",
+  "probability": 0.9999639032399585
+ },
+ {
+  "text": "I want help trying to modify my delivery address",
+  "intent": "change_shipping_address",
+  "probability": 0.9999459433684399
+ },
+ {
+  "text": "i try to speak with customer support",
+  "intent": "contact_customer_service",
+  "probability": 0.9999991698782792
+ },
+ {
+  "text": "y i cannot submit the new shipping address  valid",
+  "intent": "set_up_shipping_address",
+  "probability": 0.9999999994093685
+ },
+ {
+  "text": "I am trying to find information about opening a {{Account Type}} account",
+  "intent": "create_account",
+  "probability": 0.9831763261766312
+ },
+ {
+  "text": "i try to demand a rebate",
+  "intent": "get_refund",
+  "probability": 0.999522864838955
+ },
+ {
+  "text": "how can i file a complaint  against ur organization",
+  "intent": "complaint",
+  "probability": 0.9999999999998295
+ },
+ {
+  "text": "i  dont know what i need to do to speak with a live agent",
+  "intent": "contact_human_agent",
+  "probability": 0.9999999986547152
+ },
+ {
+  "text": "I need assistance getting the invoices from {{Person Name}}",
+  "intent": "get_invoice",
+  "probability": 0.997018166725981
+ },
+ {
+  "text": "I don't know how to file a consumer complaint",
+  "intent": "complaint",
+  "probability": 0.9999999958326136
+ },
+ {
+  "text": "need help lodging a reclamation against ur business",
+  "intent": "complaint",
+  "probability": 0.9999999999995097
+ },
+ {
+  "text": "I want assistance canceling purchase {{Order Number}}",
+  "intent": "cancel_order",
+  "probability": 0.9994123927314489
+ },
+ {
+  "text": "i want help talking with an operator",
+  "intent": "contact_human_agent",
+  "probability": 0.9999967414517754
+ },
+ {
+  "text": "I want tocheck in which cases can I request to be reimbursed",
+  "intent": "check_refund_policy",
+  "probability": 1.0
+ },
+ {
+  "text": "I'm waiting for a  compensation of {{Currency Symbol}}{{Refund Amount}}",
+  "intent": "track_refund",
+  "probability": 0.993862573793018
+ },
+ {
+  "text": "I need assistance retrieving the PIN of my user",
+  "intent": "recover_password",
+  "probability": 0.9999999945601559
+ },
+ {
+  "text": "I need to see how soon can I expect the order, help me",
+  "intent": "delivery_period",
+  "probability": 0.9999993558285795
+ },
+ {
+  "text": "hello",
+  "intent": "complaint",
+  "probability": 0.040592652729855884
+ },
+ {
+  "text": "good morning",
+  "intent": "complaint",
+  "probability": 0.040592652729855884
+ },
+ {
+  "text": "ok thanks",
+  "intent": "complaint",
+  "probability": 0.040592652729855884
+ },
+ {
+  "text": "are you a robot?",
+  "intent": "delivery_options",
+  "probability": 0.434893188110821
+ },
+ {
+  "text": "what is the weather today",
+  "intent": "delivery_options",
+  "probability": 0.22760204453490923
+ },
+ {
+  "text": "my boleto expired, can you send another one?",
+  "intent": "create_account",
+  "probability": 0.848338351588319
+ },
+ {
+  "text": "quero a segunda via do boleto",
+  "intent": "get_invoice",
+  "probability": 0.08585799359596911
+ },
+ {
+  "text": "qual o horário de atendimento?",
+  "intent": "complaint",
+  "probability": 0.040592652729855884
+ },
+ {
+  "text": "the app keeps crashing on my phone",
+  "intent": "edit_account",
+  "probability": 0.7014019824058454
+ },
+ {
+  "text": "do you sell gift cards?",
+  "intent": "contact_human_agent",
+  "probability": 0.1505545999213217
+ }
+]
