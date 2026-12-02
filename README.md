@@ -40,6 +40,33 @@ Para reexecutar tudo sem abrir o navegador:
 .venv/bin/jupyter nbconvert --to notebook --execute --inplace classificacao_contatos_naive_bayes.ipynb
 ```
 
+## Aplicação de demonstração
+
+A pasta [`web/`](web/) tem uma página que simula um atendimento: você escreve como cliente e vê, ao lado,
+a decisão (encaminhar, pedir mais detalhes ou repassar), as palavras que pesaram e as intenções mais
+prováveis em relação ao limiar de confiança, que pode ser ajustado. Tudo roda no navegador com o mesmo
+modelo exportado pelo notebook; não há servidor de modelo.
+
+```bash
+npm run preview          # ou: python3 -m http.server 8000
+# abrir http://localhost:8000/web/
+```
+
+Como a página só lê arquivos estáticos, ela também funciona no GitHub Pages publicando a raiz do
+repositório (o `index.html` da raiz redireciona para `web/`).
+
+### Saudações ("Oi", "Bom dia")
+
+Uma mensagem só de cumprimento **não recebe nota**: o modelo não conhece nenhuma palavra dela e devolveria
+só a probabilidade a priori (~1/27), que não é uma decisão. A camada de conversa
+([`ts/router.ts`](ts/router.ts)) faz o seguinte:
+
+1. Remove saudações, agradecimentos e confirmações (*oi, bom dia, obrigado, ok, hello, thanks…*) antes de
+   pontuar. Se não sobrar nada, responde ao cumprimento e espera o pedido.
+2. Acumula as mensagens do cliente e pontua o texto acumulado, porque o pedido muitas vezes vem em partes.
+3. Encaminha quando a confiança passa do limiar (0,9 por padrão). Abaixo dele, pede mais detalhes uma vez;
+   se continuar inseguro, ou se nenhuma palavra for conhecida, repassa a um LLM ou a um atendente.
+
 ## Uso fora do Python
 
 O notebook exporta o modelo treinado para [`modelo/intent_nb.json`](modelo/intent_nb.json) (66 KB): são
@@ -53,8 +80,10 @@ classifier.predict("where can I download my bill", 0.9); // { intent: "get_invoi
 classifier.predict("hello", 0.9);                         // null: confiança baixa, repassar
 ```
 
-O teste confere que o TypeScript dá a mesma intenção e a mesma probabilidade que o scikit-learn em 1.010
-mensagens (requer Node.js 23.6 ou mais recente, que executa TypeScript direto):
+Os testes conferem que o TypeScript dá a mesma intenção e a mesma probabilidade que o scikit-learn em
+1.010 mensagens, cobrem a camada de conversa e verificam se `web/lib/` está atualizado em relação a `ts/`
+(requer Node.js 23.6 ou mais recente, que executa TypeScript direto; depois de mudar `ts/`, rode
+`npm run build:web`):
 
 ```bash
 npm test
@@ -67,5 +96,8 @@ classificacao_contatos_naive_bayes.ipynb   entrega: texto, código e resultados
 modelo/intent_nb.json                      modelo exportado (gerado pelo notebook)
 modelo/parity_samples.json                 previsões do scikit-learn para o teste de paridade
 ts/classifier.ts                           classificador em TypeScript
-ts/classifier.test.ts                      teste de paridade com o scikit-learn
+ts/router.ts                               camada de conversa (saudações, acúmulo, limiar, repasse)
+ts/*.test.ts                               testes (paridade com o scikit-learn, conversa, build da web)
+web/                                       aplicação de demonstração (web/lib/ é gerado a partir de ts/)
+scripts/build-web.mjs                      gera web/lib/ removendo os tipos do TypeScript
 ```
