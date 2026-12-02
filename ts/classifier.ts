@@ -10,6 +10,14 @@ export interface ExportedModel {
   classCounts: number[];
   /** Per class, sparse [wordIndex, count] pairs. */
   featureCounts: [number, number][][];
+  /** Intent -> category (department), when exported. */
+  categories?: Record<string, string>;
+}
+
+export interface WordEvidence {
+  word: string;
+  /** log P(word | intent) - log P(word | rival): positive pushes toward intent. */
+  weight: number;
 }
 
 export interface Prediction {
@@ -44,6 +52,21 @@ export class IntentClassifier {
       for (const [word, count] of pairs) counts[word] += count;
       const logTotal = Math.log(counts.reduce((a, b) => a + b, 0));
       return counts.map((c) => Math.log(c) - logTotal);
+    });
+  }
+
+  /** Tokens of the text that the model has seen in training (the only ones that count). */
+  knownWords(text: string): string[] {
+    return tokenize(text).filter((w) => this.index.has(w));
+  }
+
+  /** How much each known word pushes the decision toward `intent` instead of `rival`. */
+  explain(text: string, intent: string, rival: string): WordEvidence[] {
+    const c = this.classes.indexOf(intent);
+    const r = this.classes.indexOf(rival);
+    return this.knownWords(text).map((word) => {
+      const w = this.index.get(word)!;
+      return { word, weight: this.logProb[c][w] - this.logProb[r][w] };
     });
   }
 
