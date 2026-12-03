@@ -1,24 +1,20 @@
 /**
  * Conversation layer in front of the classifier: decides, message by message, whether to
- * wait (small talk such as "Oi" or "Bom dia"), route the contact, ask for more detail,
+ * wait (small talk such as "Hi" or "Good morning"), route the contact, ask for more detail,
  * or hand it to an LLM / human agent.
  */
 
 import { IntentClassifier, tokenize, type Prediction } from "./classifier.ts";
 
 /**
- * Greetings, thanks and acknowledgements in Portuguese and English. They carry no intent,
+ * Greetings, thanks and acknowledgements (English, like the model). They carry no intent,
  * so they are removed before scoring; a message made only of them is not scored at all.
  */
 export const SMALL_TALK = new Set([
-  // pt
-  "oi", "oii", "oie", "ola", "olá", "opa", "eai", "aí", "ai", "alo", "alô",
-  "bom", "boa", "dia", "tarde", "noite", "tudo", "bem", "td", "bm", "beleza", "blz",
-  "obrigado", "obrigada", "obg", "brigado", "valeu", "vlw", "ok", "okay", "certo",
-  "sim", "isso", "tá", "ta", "joia", "jóia", "por", "favor", "pf", "pfv",
-  // en
-  "hi", "hii", "hello", "hey", "hiya", "good", "morning", "afternoon", "evening",
-  "thanks", "thank", "you", "thx", "ty", "yes", "yeah", "yep", "please", "pls",
+  "hi", "hii", "hello", "hey", "hiya", "howdy", "greetings",
+  "good", "morning", "afternoon", "evening", "day",
+  "thanks", "thank", "you", "thx", "ty", "cheers",
+  "ok", "okay", "yes", "yeah", "yep", "sure", "great", "cool", "please", "pls",
 ]);
 
 export type Decision =

@@ -2,8 +2,8 @@ import { IntentClassifier, tokenize } from "./lib/classifier.js";
 import { ContactRouter, SMALL_TALK } from "./lib/router.js";
 
 const EXAMPLES = [
-  "Oi",
-  "Bom dia!",
+  "Hi",
+  "Good morning!",
   "where can I download my bill",
   "I need a copy of my invoice",
   "the one from last month",

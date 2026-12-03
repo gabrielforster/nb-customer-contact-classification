@@ -14,9 +14,9 @@ const talk = (messages: string[]) => {
 };
 
 test("greetings are not scored; the request that follows is routed", () => {
-  const [oi, bomDia, request] = talk(["Oi", "Bom dia!", "where can I download my bill"]);
-  assert.equal(oi.kind, "small_talk");
-  assert.equal(bomDia.kind, "small_talk");
+  const [hi, goodMorning, request] = talk(["Hi", "Good morning!", "where can I download my bill"]);
+  assert.equal(hi.kind, "small_talk");
+  assert.equal(goodMorning.kind, "small_talk");
   assert.equal(request.kind, "routed");
   assert.equal(request.kind === "routed" && request.top[0].intent, "get_invoice");
 });
