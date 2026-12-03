@@ -8,7 +8,7 @@ A entrega é o notebook [`classificacao_contatos_naive_bayes.ipynb`](classificac
 Ele reúne a explicação do algoritmo (com um exemplo calculado à mão), o código, os resultados, as
 considerações finais e as referências.
 
-![Aplicação de demonstração: o cliente cumprimenta, faz um pedido vago e completa na mensagem seguinte; o modelo espera, pede detalhes e encaminha para Faturas](docs/images/preview-conversa.png)
+![Aplicação de demonstração: o cliente cumprimenta, faz um pedido vago e completa na mensagem seguinte; o modelo espera, pede detalhes e encaminha para Billing](docs/images/preview-conversa.png)
 
 ## Resultado
 
@@ -50,7 +50,7 @@ prováveis em relação ao limiar de confiança, que pode ser ajustado. Tudo rod
 modelo exportado pelo notebook; não há servidor de modelo.
 
 A imagem do início mostra o fluxo completo: o *"Hi"* não recebe nota, *"I need a copy of my invoice"* fica
-abaixo do limiar (31%) e, somada a *"the one from last month"*, a conversa é encaminhada a Faturas com 97%.
+abaixo do limiar (31%) e, somada a *"the one from last month"*, a conversa é encaminhada ao time de Billing (faturas) com 97%.
 A imagem abaixo (tema escuro) mostra a principal limitação do algoritmo: a frase pede para **rastrear** o
 pedido, mas *cancel* pesa mais que *track* e a ordem das palavras não conta, então o modelo encaminha
 como cancelamento com 99% de confiança.
