@@ -10,25 +10,27 @@ const EXAMPLES = [
   "good morning, I want to talk to a human agent",
   "I don't want to cancel my order, I want to track it",
   "my boleto expired, can you send another one?",
-  "preciso da segunda via do boleto",
+  "do you sell gift cards?",
 ];
 
 const DEPARTMENTS = {
-  ACCOUNT: "Cadastro e conta",
-  CANCEL: "Cancelamentos",
-  CONTACT: "Atendimento humano",
-  DELIVERY: "Entregas",
-  FEEDBACK: "Ouvidoria",
-  INVOICE: "Faturas",
-  ORDER: "Pedidos",
-  PAYMENT: "Pagamentos",
-  REFUND: "Reembolsos",
-  SHIPPING: "Endereço de entrega",
-  SUBSCRIPTION: "Assinaturas",
+  ACCOUNT: "Accounts",
+  CANCEL: "Cancellations",
+  CONTACT: "Customer Support",
+  DELIVERY: "Delivery",
+  FEEDBACK: "Feedback",
+  INVOICE: "Billing",
+  ORDER: "Orders",
+  PAYMENT: "Payments",
+  REFUND: "Refunds",
+  SHIPPING: "Shipping",
+  SUBSCRIPTION: "Subscriptions",
 };
 
 const $ = (id) => document.getElementById(id);
 const pct = (p) => `${(p * 100).toFixed(p >= 0.995 || p < 0.01 ? 1 : 0)}%`.replace(".", ",");
+// Chat side is in English (like the customer and the model); the analysis panel is in Portuguese.
+const pctEn = (p) => `${(p * 100).toFixed(p >= 0.995 || p < 0.01 ? 1 : 0)}%`;
 const escape = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 
 const model = await (await fetch(new URL("../modelo/intent_nb.json", import.meta.url))).json();
@@ -53,7 +55,7 @@ function newConversation(withDivider) {
   finished = false;
   greeted = false;
   lastDecision = null;
-  if (withDivider) add("divider", "nova conversa");
+  if (withDivider) add("divider", "new conversation");
   renderAnalysis(null, []);
 }
 
@@ -67,26 +69,26 @@ function receive(text) {
 
   switch (decision.kind) {
     case "small_talk":
-      add("msg event", `<span class="tag idle">sem nota</span> · só cumprimento, nada para classificar`);
+      add("msg event", `<span class="tag idle">no score</span> · small talk only, nothing to classify`);
       add("msg bot", router.scoredText
-        ? "Certo. Pode me contar um pouco mais?"
-        : greeted ? "Pode me contar como posso te ajudar?" : "Olá! Como posso te ajudar hoje?");
+        ? "Got it. Could you tell me a bit more?"
+        : greeted ? "How can I help you?" : "Hello! How can I help you today?");
       greeted = true;
       break;
     case "need_more":
-      add("msg event", `<span class="tag warn">inseguro</span> · ${escape(top.intent)} com ${pct(top.probability)}, abaixo do limiar`);
-      add("msg bot", "Entendi em parte. Pode me dar mais detalhes sobre o que você precisa?");
+      add("msg event", `<span class="tag warn">unsure</span> · ${escape(top.intent)} at ${pctEn(top.probability)}, below the threshold`);
+      add("msg bot", "I'm not sure I got that. Could you give me more details about what you need?");
       break;
     case "routed":
-      add("msg event", `<span class="tag ok">encaminhado</span> · ${escape(top.intent)} (${pct(top.probability)}) → ${escape(department(top.intent))}`);
-      add("msg bot", `Certo! Vou te encaminhar para o setor de <strong>${escape(department(top.intent))}</strong>.`);
+      add("msg event", `<span class="tag ok">routed</span> · ${escape(top.intent)} (${pctEn(top.probability)}) → ${escape(department(top.intent))}`);
+      add("msg bot", `Sure! I'm forwarding you to our <strong>${escape(department(top.intent))}</strong> team.`);
       finished = true;
       break;
     case "handoff":
       add("msg event", decision.reason === "unknown_words"
-        ? `<span class="tag stop">repassado</span> · nenhuma palavra conhecida pelo modelo → LLM ou atendente`
-        : `<span class="tag stop">repassado</span> · continua inseguro (${pct(top.probability)}) → LLM ou atendente`);
-      add("msg bot", "Vou chamar alguém da equipe para te ajudar, só um instante.");
+        ? `<span class="tag stop">handed off</span> · no word known to the model → LLM or human agent`
+        : `<span class="tag stop">handed off</span> · still unsure (${pctEn(top.probability)}) → LLM or human agent`);
+      add("msg bot", "I'll bring in someone from our team to help you. Just a moment.");
       finished = true;
       break;
   }
