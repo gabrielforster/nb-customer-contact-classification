@@ -8,6 +8,8 @@ A entrega é o notebook [`classificacao_contatos_naive_bayes.ipynb`](classificac
 Ele reúne a explicação do algoritmo (com um exemplo calculado à mão), o código, os resultados, as
 considerações finais e as referências.
 
+![Aplicação de demonstração: o cliente cumprimenta, faz um pedido vago e completa na mensagem seguinte; o modelo espera, pede detalhes e encaminha para Faturas](docs/images/preview-conversa.png)
+
 ## Resultado
 
 | Modelo | Acurácia | F1 macro |
@@ -47,6 +49,14 @@ a decisão (encaminhar, pedir mais detalhes ou repassar), as palavras que pesara
 prováveis em relação ao limiar de confiança, que pode ser ajustado. Tudo roda no navegador com o mesmo
 modelo exportado pelo notebook; não há servidor de modelo.
 
+A imagem do início mostra o fluxo completo: o *"Hi"* não recebe nota, *"I need a copy of my invoice"* fica
+abaixo do limiar (31%) e, somada a *"the one from last month"*, a conversa é encaminhada a Faturas com 97%.
+A imagem abaixo (tema escuro) mostra a principal limitação do algoritmo: a frase pede para **rastrear** o
+pedido, mas *cancel* pesa mais que *track* e a ordem das palavras não conta, então o modelo encaminha
+como cancelamento com 99% de confiança.
+
+![Limitação do Naive Bayes na demonstração: "I don't want to cancel my order, I want to track it" é classificada como cancel_order com 99%](docs/images/preview-ordem-das-palavras.png)
+
 ```bash
 npm run preview          # ou: python3 -m http.server 8000
 # abrir http://localhost:8000/web/
@@ -55,13 +65,13 @@ npm run preview          # ou: python3 -m http.server 8000
 Como a página só lê arquivos estáticos, ela também funciona no GitHub Pages publicando a raiz do
 repositório (o `index.html` da raiz redireciona para `web/`).
 
-### Saudações ("Oi", "Bom dia")
+### Saudações ("Hi", "Good morning")
 
 Uma mensagem só de cumprimento **não recebe nota**: o modelo não conhece nenhuma palavra dela e devolveria
 só a probabilidade a priori (~1/27), que não é uma decisão. A camada de conversa
 ([`ts/router.ts`](ts/router.ts)) faz o seguinte:
 
-1. Remove saudações, agradecimentos e confirmações (*oi, bom dia, obrigado, ok, hello, thanks…*) antes de
+1. Remove saudações, agradecimentos e confirmações (*hi, hello, good morning, thanks, ok…*) antes de
    pontuar. Se não sobrar nada, responde ao cumprimento e espera o pedido.
 2. Acumula as mensagens do cliente e pontua o texto acumulado, porque o pedido muitas vezes vem em partes.
 3. Encaminha quando a confiança passa do limiar (0,9 por padrão). Abaixo dele, pede mais detalhes uma vez;
