@@ -5,10 +5,10 @@ e prevê a intenção do contato (27 intenções, por exemplo `get_invoice`, `tr
 `contact_human_agent`), para encaminhar o atendimento ao setor certo.
 
 A entrega é o notebook [`classificacao_contatos_naive_bayes.ipynb`](classificacao_contatos_naive_bayes.ipynb).
-O foco é a implementação: um resumo curto do algoritmo, o Naive Bayes **implementado do zero com NumPy**
+O foco é a solução do problema: o Naive Bayes **implementado do zero com NumPy**
 e conferido com o scikit-learn (mesmas previsões e probabilidades), o treino, a validação cruzada, a
 avaliação no conjunto de teste, as limitações observadas, a exportação do modelo e **10 testes
-automáticos** que param a execução se algo der errado (resumo na seção 11).
+automáticos** que param a execução se algo der errado (resumo na seção 10).
 
 ![Aplicação de demonstração: o cliente cumprimenta, faz um pedido vago e completa na mensagem seguinte; o modelo espera, pede detalhes e encaminha para Billing](docs/images/preview-conversa.png)
 
